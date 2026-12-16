@@ -1,0 +1,1097 @@
+
+===== Estrazione salvataggio | exit=0 =====
+[INFO] Extracting package: C:\Users\TheGirlWhoSoldTheWor\AppData\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story\Ritka-461312620115__AutoSave_0\AutoSave_0.lsv
+[INFO] Extracted package to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\save_extracted
+
+
+
+===== Conversione salvataggio in formato leggibile | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\save_lsx
+
+
+
+===== FALLBACK LETTURA BINARIA DEL SALVATAGGIO =====
+{
+  "method": "LSV raw LSF scan / .NET Guid prefix64",
+  "save_file": "AutoSave_0.lsv",
+  "definition_prefix_count": 8328,
+  "definition_prefix_collisions": {},
+  "scanned_lsf_files": [
+    {
+      "file": "meta.lsf",
+      "bytes": 1400
+    },
+    {
+      "file": "Globals.lsf",
+      "bytes": 2277922
+    },
+    {
+      "file": "LevelCache/TUT_Avernus_C.lsf",
+      "bytes": 438083
+    },
+    {
+      "file": "LevelCache/SYS_CC_I.lsf",
+      "bytes": 23622
+    }
+  ],
+  "skipped_lsf_files": [],
+  "matched_guid_count": 16,
+  "groups": [
+    {
+      "file": "Globals.lsf",
+      "node_id": "BinaryAppearanceGroup_1",
+      "guid_count": 9,
+      "offset_start": 1819216,
+      "offset_end": 1819344,
+      "slots": [
+        "Private Parts",
+        "Horns",
+        "Piercing",
+        "Beard",
+        "Head",
+        "Piercing",
+        "Piercing",
+        "Piercing",
+        "Hair"
+      ]
+    },
+    {
+      "file": "Globals.lsf",
+      "node_id": "BinaryAppearanceGroup_2",
+      "guid_count": 7,
+      "offset_start": 1819375,
+      "offset_end": 1819471,
+      "slots": [
+        "Piercing",
+        "Head",
+        "Hair",
+        "Piercing",
+        "Piercing",
+        "Piercing",
+        "Private Parts"
+      ]
+    }
+  ],
+  "hits": [
+    {
+      "file": "Globals.lsf",
+      "offset": 1819216,
+      "guid": "d7a61f14-1d65-4140-ebaf-7edf087e9c1e",
+      "definition_uuid": "d7a61f14-1d65-4140-afeb-df7e7e081e9c",
+      "slot": "Private Parts",
+      "definition_source": "Data/Shared.pak/Public/SharedDev/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819232,
+      "guid": "5d6b0129-4b59-48a0-2480-0a8e95f21b01",
+      "definition_uuid": "5d6b0129-4b59-48a0-8024-8e0af295011b",
+      "slot": "Horns",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819248,
+      "guid": "573f4b09-308a-45af-8eb1-866faf68a20e",
+      "definition_uuid": "573f4b09-308a-45af-b18e-6f8668af0ea2",
+      "slot": "Piercing",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819264,
+      "guid": "06d99409-955b-474b-ed91-b86f9ea63d3d",
+      "definition_uuid": "06d99409-955b-474b-91ed-6fb8a69e3d3d",
+      "slot": "Beard",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819280,
+      "guid": "b9277ab0-63b2-4303-c19b-2f117da11fce",
+      "definition_uuid": "b9277ab0-63b2-4303-9bc1-112fa17dce1f",
+      "slot": "Head",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819296,
+      "guid": "33fb7410-0373-44ce-5286-214a1d3e70c4",
+      "definition_uuid": "33fb7410-0373-44ce-8652-4a213e1dc470",
+      "slot": "Piercing",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819312,
+      "guid": "38be22d9-9dad-45a0-8aa3-cce8bac84e1f",
+      "definition_uuid": "38be22d9-9dad-45a0-a38a-e8ccc8ba1f4e",
+      "slot": "Piercing",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819328,
+      "guid": "c2797414-c4c8-4898-b092-7a0cac09da3b",
+      "definition_uuid": "c2797414-c4c8-4898-92b0-0c7a09ac3bda",
+      "slot": "Piercing",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819344,
+      "guid": "11bb8cf7-bbdc-40b6-7eb1-11c4332cf988",
+      "definition_uuid": "11bb8cf7-bbdc-40b6-b17e-c4112c3369f9",
+      "slot": "Hair",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819375,
+      "guid": "d4346eaa-656d-4ff4-8283-40f9a9fa6529",
+      "definition_uuid": "d4346eaa-656d-4ff4-8382-f940faa92965",
+      "slot": "Piercing",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819391,
+      "guid": "37c63ccf-1d4a-4103-4da9-ac4c4e1c12fe",
+      "definition_uuid": "37c63ccf-1d4a-4103-a94d-4cac1c4efe12",
+      "slot": "Head",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819407,
+      "guid": "4aac9b41-75f7-4724-cdb3-cae60081a792",
+      "definition_uuid": "4aac9b41-75f7-4724-b3cd-e6ca810092a7",
+      "slot": "Hair",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819423,
+      "guid": "840aac96-fc21-4f7a-e095-ddbbf299fde8",
+      "definition_uuid": "840aac96-fc21-4f7a-95e0-bbdd99f2e8fd",
+      "slot": "Piercing",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819439,
+      "guid": "8231239f-2dcd-477e-238b-da86f4b08f31",
+      "definition_uuid": "8231239f-2dcd-477e-8b23-86dab0f4318f",
+      "slot": "Piercing",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819455,
+      "guid": "a5c9175c-a997-4792-06a6-b96477a25b4c",
+      "definition_uuid": "a5c9175c-a997-4792-a606-64b9a2774c5b",
+      "slot": "Piercing",
+      "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+    },
+    {
+      "file": "Globals.lsf",
+      "offset": 1819471,
+      "guid": "7ce29f68-bc5f-4e88-48bc-209f4df63f94",
+      "definition_uuid": "7ce29f68-bc5f-4e88-bc48-9f20f64d943f",
+      "slot": "Private Parts",
+      "definition_source": "Data/Shared.pak/Public/SharedDev/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+    }
+  ]
+}
+
+
+===== Conversione resource bank 1 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_001
+
+
+
+===== Conversione resource bank 2 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_002
+
+
+
+===== Conversione resource bank 3 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_003
+
+
+
+===== Conversione resource bank 4 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_004
+
+
+
+===== Conversione resource bank 5 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_005
+
+
+
+===== Conversione resource bank 6 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_006
+
+
+
+===== Conversione resource bank 7 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_007
+
+
+
+===== Conversione resource bank 8 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_008
+
+
+
+===== Conversione resource bank 9 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_009
+
+
+
+===== Conversione resource bank 10 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_010
+
+
+
+===== Conversione resource bank 11 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_011
+
+
+
+===== Conversione resource bank 12 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_012
+
+
+
+===== Conversione resource bank 13 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_013
+
+
+
+===== Conversione resource bank 14 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_014
+
+
+
+===== Conversione resource bank 15 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_015
+
+
+
+===== Conversione resource bank 16 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_016
+
+
+
+===== Conversione resource bank 17 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_017
+
+
+
+===== Conversione resource bank 18 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_018
+
+
+
+===== Conversione resource bank 19 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_019
+
+
+
+===== Conversione resource bank 20 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_020
+
+
+
+===== Conversione resource bank 21 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_021
+
+
+
+===== Conversione resource bank 22 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_022
+
+
+
+===== Conversione resource bank 23 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_023
+
+
+
+===== Conversione resource bank 24 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_024
+
+
+
+===== Conversione resource bank 25 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_025
+
+
+
+===== Conversione resource bank 26 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_026
+
+
+
+===== Conversione resource bank 27 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_027
+
+
+
+===== Conversione resource bank 28 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_028
+
+
+
+===== Conversione resource bank 29 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_029
+
+
+
+===== Conversione resource bank 30 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_030
+
+
+
+===== Conversione resource bank 31 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_031
+
+
+
+===== Conversione resource bank 32 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_032
+
+
+
+===== Conversione resource bank 33 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_033
+
+
+
+===== Conversione resource bank 34 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_034
+
+
+
+===== Conversione resource bank 35 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_035
+
+
+
+===== Conversione resource bank 36 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_036
+
+
+
+===== Conversione resource bank 37 | exit=0 =====
+[INFO] Wrote resources to: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\bank_out_037
+
+
+
+===== Conversione corpo/modello 2b3c2c89e9_tif_f_nkd_body_genital_a.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\2b3c2c89e9_tif_f_nkd_body_genital_a.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\2b3c2c89e9_2b3c2c89e9_tif_f_nkd_body_genital_a.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 778be9675a_tif_f_nkd_horns_a.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\778be9675a_tif_f_nkd_horns_a.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\778be9675a_778be9675a_tif_f_nkd_horns_a.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 10adb7ff16_prc_stud_tusk_a_r.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\10adb7ff16_prc_stud_tusk_a_r.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\10adb7ff16_10adb7ff16_prc_stud_tusk_a_r.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 3bc8e60c91_tif_f_nkd_head_a.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\3bc8e60c91_tif_f_nkd_head_a.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\3bc8e60c91_3bc8e60c91_tif_f_nkd_head_a.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello e9091db75b_prc_sword_a_l.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\e9091db75b_prc_sword_a_l.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\e9091db75b_e9091db75b_prc_sword_a_l.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 2ce9d1a3d2_prc_sword_a_r.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\2ce9d1a3d2_prc_sword_a_r.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\2ce9d1a3d2_2ce9d1a3d2_prc_sword_a_r.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 46ccbe84ce_hair_hum_f_gnomecut_long_c_spring_base.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\46ccbe84ce_hair_hum_f_gnomecut_long_c_spring_base.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\46ccbe84ce_46ccbe84ce_hair_hum_f_gnomecut_long_c_spring_base.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 3e09d6ab56_hair_hum_f_gnomecut_long_c_spring.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\3e09d6ab56_hair_hum_f_gnomecut_long_c_spring.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\3e09d6ab56_3e09d6ab56_hair_hum_f_gnomecut_long_c_spring.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello cedb8831bd_tif_f_nkd_body_a.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\cedb8831bd_tif_f_nkd_body_a.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\cedb8831bd_cedb8831bd_tif_f_nkd_body_a.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 68b0cd92c6_prc_stud_ball.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\68b0cd92c6_prc_stud_ball.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\68b0cd92c6_68b0cd92c6_prc_stud_ball.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello f866fd9220_elf_m_nkd_head_c.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\f866fd9220_elf_m_nkd_head_c.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\f866fd9220_f866fd9220_elf_m_nkd_head_c.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 1b915c168c_hair_hum_m_straight_long_c_spring.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\1b915c168c_hair_hum_m_straight_long_c_spring.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\1b915c168c_1b915c168c_hair_hum_m_straight_long_c_spring.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello ebf5086fa5_prc_ring_spike_b_l.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\ebf5086fa5_prc_ring_spike_b_l.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\ebf5086fa5_ebf5086fa5_prc_ring_spike_b_l.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello e26dc13202_prc_ring_spike_b_r.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\e26dc13202_prc_ring_spike_b_r.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\e26dc13202_e26dc13202_prc_ring_spike_b_r.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello b269f88033_hum_m_nkd_body_genital_b_nohair.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\b269f88033_hum_m_nkd_body_genital_b_nohair.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\b269f88033_b269f88033_hum_m_nkd_body_genital_b_nohair.glb
+[INFO] Export completed successfully.
+
+
+
+===== Conversione corpo/modello 0910ddd80b_hum_m_nkd_body_a.gr2 | exit=0 =====
+[DEBUG] Using log level: ALL
+[DEBUG] Using game: BaldursGate3
+[DEBUG] Using graphics options:
+[DEBUG]    deduplicate-vertices = True
+[DEBUG]    flip-uvs = True
+[DEBUG]    ignore-uv-nan = True
+[DEBUG]    disable-qtangents = False
+[DEBUG]    y-up-skeletons = True
+[DEBUG]    force-legacy-version = False
+[DEBUG]    compact-tris = True
+[DEBUG]    build-dummy-skeleton = True
+[DEBUG]    apply-basis-transforms = True
+[DEBUG]    mirror-skeletons = False
+[DEBUG]    x-flip-meshes = False
+[DEBUG]    conform = False
+[DEBUG]    conform-copy = False
+[DEBUG]    export-normals = True
+[DEBUG]    export-tangents = True
+[DEBUG]    export-uvs = True
+[DEBUG]    export-colors = True
+[DEBUG]    recalculate-normals = False
+[DEBUG]    recalculate-tangents = False
+[DEBUG]    recalculate-iwt = False
+[DEBUG]    deduplicate-uvs = True
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\extracted_assets\GR2\0910ddd80b_hum_m_nkd_body_a.gr2
+[DEBUG] Using path: C:\Users\TheGirlWhoSoldTheWor\Desktop\BG3_Exports\AutoSave_0_20261216_004523\BG3_OneClick_10_a2pnfhkv\models_glb\0910ddd80b_0910ddd80b_hum_m_nkd_body_a.glb
+[INFO] Export completed successfully.
+
+
+
+===== BLENDER ASSEMBLY =====
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Body_A_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Body_A_Mesh_LOD1
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Body_A_Mesh_LOD2
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Body_A_Mesh_LOD3
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Body_A_Mesh_LOD4
+00:47:12 | INFO: glTF import finished in 0.08s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Mouth_Interior_Fangs_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Eyes_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Ears_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Tearline_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Eyelashes_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Eyeshadow_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Scalp_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Mesh_LOD1
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Ears_Mesh_LOD1
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Scalp_Mesh_LOD1
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Mesh_LOD2
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Ears_Mesh_LOD2
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Scalp_Mesh_LOD2
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Mesh_LOD3
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Ears_Mesh_LOD3
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Head_A_Mesh_LOD4
+00:47:12 | INFO: glTF import finished in 0.11s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node HAIR_HUM_F_GnomeCut_Long_C_Spring_Mesh
+00:47:12 | INFO: Blender create Mesh node HAIR_HUM_F_GnomeCut_Long_C_Spring_Mesh_LOD1
+00:47:12 | INFO: glTF import finished in 0.17s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: glTF import finished in 0.01s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Horns_A_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Horns_A_Mesh_LOD1
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Horns_A_Mesh_LOD2
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Horns_A_Mesh_LOD3
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Horns_A_Mesh_LOD4
+00:47:12 | INFO: glTF import finished in 0.02s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Body_Genital_A_Mesh
+00:47:12 | INFO: Blender create Mesh node TIF_F_NKD_Body_Genital_A_Mesh_LOD1
+00:47:12 | INFO: glTF import finished in 0.02s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node PRC_Stud_Tusk_A_R_Mesh
+00:47:12 | INFO: Blender create Mesh node PRC_Stud_Tusk_A_R_Mesh_LOD1
+00:47:12 | INFO: glTF import finished in 0.00s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node PRC_Stud_Tusk_A_R_Mesh
+00:47:12 | INFO: Blender create Mesh node PRC_Stud_Tusk_A_R_Mesh_LOD1
+00:47:12 | INFO: glTF import finished in 0.00s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node PRC_Sword_A_L_Mesh
+00:47:12 | INFO: Blender create Mesh node PRC_Sword_A_L_Mesh_LOD1
+00:47:12 | INFO: glTF import finished in 0.00s
+00:47:12 | INFO: Data are loaded, start creating Blender stuff
+00:47:12 | INFO: Blender create Mesh node PRC_Sword_A_R_Mesh
+00:47:12 | INFO: Blender create Mesh node PRC_Sword_A_R_Mesh_LOD1
+00:47:12 | INFO: glTF import finished in 0.00s
+INFO Draco mesh compression is available, use library at C:\Users\TheGirlWhoSoldTheWor\AppData\Local\BG3_Character_Exporter\Blender_4.5.17\blender-4.5.17-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+00:47:13 | INFO: Starting glTF 2.0 export
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Body_A_Mesh
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Head_A_Ears_Mesh
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Head_A_Eyelashes_Mesh
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Head_A_Eyes_Mesh
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Head_A_Eyeshadow_Mesh
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Head_A_Mesh
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Head_A_Mouth_Interior_Fangs_Mesh
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Head_A_Scalp_Mesh
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Head_A_Tearline_Mesh
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: PRC_Sword_A_L_Mesh
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: PRC_Sword_A_R_Mesh
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: PRC_Stud_Tusk_A_R_Mesh.001
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: PRC_Stud_Tusk_A_R_Mesh_LOD1.001
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: PRC_Stud_Tusk_A_R_Mesh
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: HAIR_HUM_F_GnomeCut_Long_C_Spring_Mesh
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Horns_A_Mesh
+00:47:13 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Extracting primitive: TIF_F_NKD_Body_Genital_A_Mesh
+00:47:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:13 | INFO: Primitives created: 1
+00:47:13 | INFO: Finished glTF 2.0 export in 0.5850780010223389 s
+
+Info: Saved as "Personaggio_01_Tiefling_F.blend"
+BG3_CHARACTER_EXPORTED Personaggio_01_Tiefling_F 24598060
+00:47:13 | INFO: Data are loaded, start creating Blender stuff
+00:47:13 | INFO: Blender create Mesh node HUM_M_NKD_Body_A_Mesh
+00:47:13 | INFO: Blender create Mesh node HUM_M_NKD_Body_A_Mesh_LOD1
+00:47:13 | INFO: Blender create Mesh node HUM_M_NKD_Body_A_Mesh_LOD2
+00:47:13 | INFO: Blender create Mesh node HUM_M_NKD_Body_A_Mesh_LOD3
+00:47:13 | INFO: Blender create Mesh node HUM_M_NKD_Body_A_Mesh_LOD4
+00:47:13 | INFO: glTF import finished in 0.09s
+00:47:13 | INFO: Data are loaded, start creating Blender stuff
+00:47:13 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Mesh
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Mouth_Interior_Mesh
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Eyes_Mesh
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Ears_Mesh
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Tearline_Mesh
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Eyelashes_Mesh
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Eyeshadow_Mesh
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Scalp_Mesh
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Mesh_LOD1
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Ears_Mesh_LOD1
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Scalp_Mesh_LOD1
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Mesh_LOD2
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Ears_Mesh_LOD2
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Scalp_Mesh_LOD2
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Mesh_LOD3
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Ears_Mesh_LOD3
+00:47:14 | INFO: Blender create Mesh node ELF_M_NKD_Head_C_Mesh_LOD4
+00:47:14 | INFO: glTF import finished in 0.10s
+00:47:14 | INFO: Data are loaded, start creating Blender stuff
+00:47:14 | INFO: Blender create Mesh node HAIR_HUM_M_Straight_Long_C_Spring_Mesh
+00:47:14 | INFO: Blender create Mesh node HAIR_HUM_M_Straight_Long_C_Spring_Mesh_LOD1
+00:47:14 | INFO: glTF import finished in 0.11s
+00:47:14 | INFO: Data are loaded, start creating Blender stuff
+00:47:14 | INFO: Blender create Mesh node HUM_M_NKD_Body_Genital_B_NoHair_Mesh
+00:47:14 | INFO: Blender create Mesh node HUM_M_NKD_Body_Genital_B_NoHair_Mesh_LOD1
+00:47:14 | INFO: Blender create Mesh node HUM_M_NKD_Body_Genital_B_NoHair_Mesh_LOD2
+00:47:14 | INFO: glTF import finished in 0.01s
+00:47:14 | INFO: Data are loaded, start creating Blender stuff
+00:47:14 | INFO: Blender create Mesh node PRC_Ring_Spike_B_L_Mesh
+00:47:14 | INFO: Blender create Mesh node PRC_Ring_Spike_B_L_Mesh_LOD1
+00:47:14 | INFO: glTF import finished in 0.00s
+00:47:14 | INFO: Data are loaded, start creating Blender stuff
+00:47:14 | INFO: Blender create Mesh node PRC_Ring_Spike_B_R_Mesh
+00:47:14 | INFO: Blender create Mesh node PRC_Ring_Spike_B_R_Mesh_LOD1
+00:47:14 | INFO: glTF import finished in 0.01s
+00:47:14 | INFO: Data are loaded, start creating Blender stuff
+00:47:14 | INFO: Blender create Mesh node PRC_Stud_Ball_Mesh
+00:47:14 | INFO: Blender create Mesh node PRC_Stud_Ball_Mesh_LOD1
+00:47:14 | INFO: glTF import finished in 0.00s
+00:47:14 | INFO: Data are loaded, start creating Blender stuff
+00:47:14 | INFO: Blender create Mesh node PRC_Stud_Ball_Mesh
+00:47:14 | INFO: Blender create Mesh node PRC_Stud_Ball_Mesh_LOD1
+00:47:14 | INFO: glTF import finished in 0.00s
+00:47:14 | INFO: Starting glTF 2.0 export
+00:47:14 | INFO: Extracting primitive: HUM_M_NKD_Body_A_Mesh
+00:47:14 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: ELF_M_NKD_Head_C_Ears_Mesh
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: ELF_M_NKD_Head_C_Eyelashes_Mesh
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: ELF_M_NKD_Head_C_Eyes_Mesh
+00:47:14 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: ELF_M_NKD_Head_C_Eyeshadow_Mesh
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: ELF_M_NKD_Head_C_Mesh
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: ELF_M_NKD_Head_C_Mouth_Interior_Mesh
+00:47:14 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: ELF_M_NKD_Head_C_Scalp_Mesh
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: ELF_M_NKD_Head_C_Tearline_Mesh
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: PRC_Stud_Ball_Mesh
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: PRC_Stud_Ball_Mesh.001
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: PRC_Stud_Ball_Mesh_LOD1.001
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: PRC_Ring_Spike_B_L_Mesh
+00:47:14 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: PRC_Ring_Spike_B_R_Mesh
+00:47:14 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: HAIR_HUM_M_Straight_Long_C_Spring_Mesh
+00:47:14 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:14 | INFO: Primitives created: 1
+00:47:14 | INFO: Extracting primitive: HUM_M_NKD_Body_Genital_B_NoHair_Mesh
+00:47:14 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+00:47:14 | INFO: Primitives created: 1
+00:47:20 | INFO: Finished glTF 2.0 export in 6.571998596191406 s
+
+Info: Saved as "Personaggio_02_Elf_M.blend"
+BG3_CHARACTER_EXPORTED Personaggio_02_Elf_M 43759284
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+
+Blender quit

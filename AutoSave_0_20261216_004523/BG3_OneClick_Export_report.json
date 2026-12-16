@@ -1,0 +1,314 @@
+{
+  "tool_version": "1.0.0",
+  "save_file": "AutoSave_0.lsv",
+  "output_directory": "C:\\Users\\TheGirlWhoSoldTheWor\\Desktop\\BG3_Exports\\AutoSave_0_20261216_004523",
+  "status": "completed",
+  "characters": [
+    {
+      "name": "Personaggio_01_Tiefling_F",
+      "body": "Generated/Public/Shared/Assets/Characters/_Models/Tieflings/_Female/Resources/TIF_F_NKD_Body_A.GR2",
+      "head": "Generated/Public/Shared/Assets/Characters/_Anims/Tieflings/_Female/Resources/TIF_F_NKD_Head_A.GR2",
+      "models_requested": 10,
+      "models_imported": 10,
+      "glb": "Personaggio_01_Tiefling_F.glb",
+      "glb_bytes": 24598060,
+      "glb_stats": {
+        "meshes": 17,
+        "skins": 6,
+        "images": 8,
+        "materials": 13
+      },
+      "texture_sets": [
+        "tif_f_nkd_body_a",
+        "tif_f_nkd_body_genital_a",
+        "tif_f_nkd_head_a",
+        "tif_nkd_horns_a"
+      ],
+      "warnings": []
+    },
+    {
+      "name": "Personaggio_02_Elf_M",
+      "body": "Generated/Public/Shared/Assets/Characters/_Models/Humans/_Male/Resources/HUM_M_NKD_Body_A.GR2",
+      "head": "Generated/Public/Shared/Assets/Characters/_Anims/Elves/_Male/Resources/ELF_M_NKD_Head_C.GR2",
+      "models_requested": 8,
+      "models_imported": 8,
+      "glb": "Personaggio_02_Elf_M.glb",
+      "glb_bytes": 43759284,
+      "glb_stats": {
+        "meshes": 16,
+        "skins": 4,
+        "images": 2,
+        "materials": 12
+      },
+      "texture_sets": [
+        "hum_m_nkd_body_a",
+        "hum_m_nkd_head_c"
+      ],
+      "warnings": []
+    }
+  ],
+  "warnings": [],
+  "detected_paths": {
+    "divine": "G:\\Baldurs Gate 3\\Nuova cartella\\Packed\\Tools\\Divine.exe",
+    "data": "G:\\Baldurs Gate 3\\Data",
+    "mods": "C:\\Users\\TheGirlWhoSoldTheWor\\AppData\\Local\\Larian Studios\\Baldur's Gate 3\\Mods",
+    "blender": "C:\\Users\\TheGirlWhoSoldTheWor\\AppData\\Local\\BG3_Character_Exporter\\Blender_4.5.17\\blender-4.5.17-windows-x64\\blender.exe",
+    "granny2": "G:\\Baldurs Gate 3\\Nuova cartella\\Packed\\Tools\\granny2.dll"
+  },
+  "definition_records": 8328,
+  "definition_parse_errors": 0,
+  "save_info": {
+    "Active Party": {
+      "Characters": [
+        {
+          "Classes": [
+            {
+              "Main": "Warlock",
+              "Sub": "GreatOldOne"
+            }
+          ],
+          "Experience Points (Current level)": 0,
+          "Experience Points (Total)": 0,
+          "Level": 1,
+          "Origin": "Generic",
+          "Position": [
+            53.0580940246582,
+            17.810546875,
+            -426.5262145996094
+          ],
+          "Race": "Tiefling_Asmodeus",
+          "Subregion": ""
+        }
+      ]
+    },
+    "Current Level": "TUT_Avernus_C",
+    "Difficulty": [
+      "DifficultyMedium",
+      "RulesetLarian"
+    ],
+    "Game Version": "4.1.1.6758295",
+    "Platform": "Steam",
+    "Save Name": "AutoSave_0"
+  },
+  "save_lsf_count": 4,
+  "save_lsx_count": 4,
+  "appearance_groups_found": 1,
+  "binary_scan": {
+    "method": "LSV raw LSF scan / .NET Guid prefix64",
+    "save_file": "AutoSave_0.lsv",
+    "definition_prefix_count": 8328,
+    "definition_prefix_collisions": {},
+    "scanned_lsf_files": [
+      {
+        "file": "meta.lsf",
+        "bytes": 1400
+      },
+      {
+        "file": "Globals.lsf",
+        "bytes": 2277922
+      },
+      {
+        "file": "LevelCache/TUT_Avernus_C.lsf",
+        "bytes": 438083
+      },
+      {
+        "file": "LevelCache/SYS_CC_I.lsf",
+        "bytes": 23622
+      }
+    ],
+    "skipped_lsf_files": [],
+    "matched_guid_count": 16,
+    "groups": [
+      {
+        "file": "Globals.lsf",
+        "node_id": "BinaryAppearanceGroup_1",
+        "guid_count": 9,
+        "offset_start": 1819216,
+        "offset_end": 1819344,
+        "slots": [
+          "Private Parts",
+          "Horns",
+          "Piercing",
+          "Beard",
+          "Head",
+          "Piercing",
+          "Piercing",
+          "Piercing",
+          "Hair"
+        ]
+      },
+      {
+        "file": "Globals.lsf",
+        "node_id": "BinaryAppearanceGroup_2",
+        "guid_count": 7,
+        "offset_start": 1819375,
+        "offset_end": 1819471,
+        "slots": [
+          "Piercing",
+          "Head",
+          "Hair",
+          "Piercing",
+          "Piercing",
+          "Piercing",
+          "Private Parts"
+        ]
+      }
+    ],
+    "hits": [
+      {
+        "file": "Globals.lsf",
+        "offset": 1819216,
+        "guid": "d7a61f14-1d65-4140-ebaf-7edf087e9c1e",
+        "definition_uuid": "d7a61f14-1d65-4140-afeb-df7e7e081e9c",
+        "slot": "Private Parts",
+        "definition_source": "Data/Shared.pak/Public/SharedDev/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819232,
+        "guid": "5d6b0129-4b59-48a0-2480-0a8e95f21b01",
+        "definition_uuid": "5d6b0129-4b59-48a0-8024-8e0af295011b",
+        "slot": "Horns",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819248,
+        "guid": "573f4b09-308a-45af-8eb1-866faf68a20e",
+        "definition_uuid": "573f4b09-308a-45af-b18e-6f8668af0ea2",
+        "slot": "Piercing",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819264,
+        "guid": "06d99409-955b-474b-ed91-b86f9ea63d3d",
+        "definition_uuid": "06d99409-955b-474b-91ed-6fb8a69e3d3d",
+        "slot": "Beard",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819280,
+        "guid": "b9277ab0-63b2-4303-c19b-2f117da11fce",
+        "definition_uuid": "b9277ab0-63b2-4303-9bc1-112fa17dce1f",
+        "slot": "Head",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819296,
+        "guid": "33fb7410-0373-44ce-5286-214a1d3e70c4",
+        "definition_uuid": "33fb7410-0373-44ce-8652-4a213e1dc470",
+        "slot": "Piercing",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819312,
+        "guid": "38be22d9-9dad-45a0-8aa3-cce8bac84e1f",
+        "definition_uuid": "38be22d9-9dad-45a0-a38a-e8ccc8ba1f4e",
+        "slot": "Piercing",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819328,
+        "guid": "c2797414-c4c8-4898-b092-7a0cac09da3b",
+        "definition_uuid": "c2797414-c4c8-4898-92b0-0c7a09ac3bda",
+        "slot": "Piercing",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819344,
+        "guid": "11bb8cf7-bbdc-40b6-7eb1-11c4332cf988",
+        "definition_uuid": "11bb8cf7-bbdc-40b6-b17e-c4112c3369f9",
+        "slot": "Hair",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819375,
+        "guid": "d4346eaa-656d-4ff4-8283-40f9a9fa6529",
+        "definition_uuid": "d4346eaa-656d-4ff4-8382-f940faa92965",
+        "slot": "Piercing",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819391,
+        "guid": "37c63ccf-1d4a-4103-4da9-ac4c4e1c12fe",
+        "definition_uuid": "37c63ccf-1d4a-4103-a94d-4cac1c4efe12",
+        "slot": "Head",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819407,
+        "guid": "4aac9b41-75f7-4724-cdb3-cae60081a792",
+        "definition_uuid": "4aac9b41-75f7-4724-b3cd-e6ca810092a7",
+        "slot": "Hair",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819423,
+        "guid": "840aac96-fc21-4f7a-e095-ddbbf299fde8",
+        "definition_uuid": "840aac96-fc21-4f7a-95e0-bbdd99f2e8fd",
+        "slot": "Piercing",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819439,
+        "guid": "8231239f-2dcd-477e-238b-da86f4b08f31",
+        "definition_uuid": "8231239f-2dcd-477e-8b23-86dab0f4318f",
+        "slot": "Piercing",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819455,
+        "guid": "a5c9175c-a997-4792-06a6-b96477a25b4c",
+        "definition_uuid": "a5c9175c-a997-4792-a606-64b9a2774c5b",
+        "slot": "Piercing",
+        "definition_source": "Data/Shared.pak/Public/Shared/CharacterCreation/CharacterCreationSharedVisuals.lsx"
+      },
+      {
+        "file": "Globals.lsf",
+        "offset": 1819471,
+        "guid": "7ce29f68-bc5f-4e88-48bc-209f4df63f94",
+        "definition_uuid": "7ce29f68-bc5f-4e88-bc48-9f20f64d943f",
+        "slot": "Private Parts",
+        "definition_source": "Data/Shared.pak/Public/SharedDev/CharacterCreation/CharacterCreationAppearanceVisuals.lsx"
+      }
+    ]
+  },
+  "appearance_definitions_matched": 16,
+  "visual_resources_to_resolve": 13,
+  "resource_banks_scanned": 1478,
+  "visual_resources_resolved": 13,
+  "resource_bank_errors": 0,
+  "characters_detected": 2,
+  "model_paths_requested": 16,
+  "pak_archives_scanned": 39,
+  "pak_entries_scanned": 1038483,
+  "models_extracted": 16,
+  "textures_extracted": 48,
+  "models_missing_from_archives": [],
+  "pak_archive_errors": 1,
+  "asset_extraction_errors": 0,
+  "texture_sets_found": 12,
+  "texture_dds_extracted": 48,
+  "texture_png_generated": 11,
+  "optional_components_missing": [],
+  "bank_errors": [],
+  "archive_errors": [
+    {
+      "archive": "G:\\Baldurs Gate 3\\Data\\LowTex.pak",
+      "error": "archivio solid: non supportato da questo estrattore"
+    }
+  ],
+  "extraction_errors": []
+}
