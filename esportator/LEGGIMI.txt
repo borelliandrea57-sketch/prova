@@ -1,0 +1,63 @@
+BG3 ONE-CLICK CHARACTER EXPORTER 1.0
+====================================
+
+OBIETTIVO
+Scegli un solo file di salvataggio .LSV. Il programma legge i gruppi estetici,
+recupera modelli e texture dai PAK del gioco e dai PAK/archivi della cartella
+Mods, converte i modelli e assembla un GLB texturizzato per ogni personaggio.
+
+NON DEVI PIU' SELEZIONARE
+- BG3_Universal_Export_071.zip
+- BG3_Definizioni_Universali.zip (il catalogo e' gia' incluso nello ZIP)
+- Divine.exe
+- la cartella Data
+- la cartella Mods
+- blender.exe
+- la cartella di destinazione
+
+AVVIO
+1. Estrai TUTTO lo ZIP in una cartella.
+2. Avvia AVVIA_BG3_ONE_CLICK_10.bat.
+3. Seleziona soltanto il file .LSV.
+4. Attendi: l'esportatore trova automaticamente il resto.
+
+DOVE TROVI I RISULTATI
+Desktop\BG3_Exports\NOME_SAVE_DATA_ORA\
+
+Dentro troverai:
+- un .GLB completo per ogni gruppo estetico/personaggio riconosciuto;
+- Progetti_Blender\ con i file .blend modificabili;
+- Texture_DDS_originali\ con le mappe DDS recuperate;
+- Texture_PNG_usate\ con le immagini preparate per i materiali;
+- report JSON e log.
+
+RICONOSCIMENTO AUTOMATICO
+Il programma prova prima il percorso BG3/LSLib gia' usato in precedenza:
+G:\Baldurs Gate 3\Data
+G:\Baldurs Gate 3\Nuova cartella\Packed\Tools\Divine.exe
+Poi cerca altre installazioni Steam e cartelle LSLib comuni.
+Le mod vengono lette dalla cartella standard Larian in AppData, se presente.
+
+BLENDER
+Se Blender e' gia' installato, viene individuato automaticamente. Se non viene
+trovato, il programma scarica una sola volta Blender portatile 4.5.17 dal server
+ufficiale e verifica il pacchetto con SHA-256 prima di estrarlo. Il download e'
+circa 380 MiB e richiede una connessione Internet.
+
+IMPORTANTE
+- Il catalogo delle definizioni incluso e' quello creato dai file di gioco e
+  dalle mod raccolte nella scansione precedente. Le risorse dei PAK vengono
+  cercate nuovamente nelle cartelle di gioco e Mods a ogni esecuzione.
+- Se aggiungi nuove mod di razze/estetica dopo la creazione di questo catalogo,
+  le nuove definizioni potrebbero richiedere un aggiornamento del catalogo.
+- Gli shader proprietari di BG3 non sono riprodotti in modo identico: le mappe
+  standard vengono convertite in materiali PBR compatibili con glTF; alcune
+  tinte/maschere speciali possono risultare approssimate.
+- Il programma esporta i componenti estetici riconosciuti nel salvataggio.
+  L'armatura/vestiti equipaggiati non sono garantiti in questa versione se non
+  compaiono tra le risorse estetiche risolte.
+- Non modifica il salvataggio o i file del gioco.
+
+SE SI FERMA
+Invia BG3_OneClick_Export_report.json e BG3_OneClick_Export.log.txt dalla
+cartella di output. Non devi ripetere le selezioni dei vecchi pacchetti.
