@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="CharacterCreationAppearanceVisuals">
+        <node id="root">
+            <children>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="5977bb22-cd74-13ac-35b0-229ed71a7049"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7c30f5e2g5776gce73g5697ge32cb624b12e" version="2"/>
+                    <attribute id="IconIdOverride" type="FixedString" value="Vellur_Icon"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="a3500531-a6f7-43b6-aad4-f5a8497e4b58"/>
+                    <attribute id="VisualResource" type="guid" value="1901b9f0-68b3-4b6c-89a8-eb42044af23e"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3770751e-cc82-0b38-eed7-ffc3a94446e0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="haee5bbc4gb344g61cfg9e3cg475e08480ecf" version="2"/>
+                    <attribute id="IconIdOverride" type="FixedString" value="Vistra_Icon"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="bfe4e857-e2cb-4ae4-a171-4962236dc337"/>
+                    <attribute id="VisualResource" type="guid" value="89eb7cf2-eb0e-4bba-8ad4-20d10085e3f8"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="5977bb22-cd74-13ac-35b0-229ed71a7049"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h611c90c6g42d2g6539g6763g5693195e0e46" version="1"/>
+                    <attribute id="IconIdOverride" type="FixedString" value="Nessra_Icon"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="8d5168fb-70ef-4b58-8d80-daa43cb5ebc0"/>
+                    <attribute id="VisualResource" type="guid" value="066c8df1-6cc7-4f69-97f7-119dafb13661"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="5977bb22-cd74-13ac-35b0-229ed71a7049"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h565aff77gca4ag7d96gaf6fg19fddcdd0e84" version="1"/>
+                    <attribute id="IconIdOverride" type="FixedString" value="Zigrul_Icon"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="059ef392-88d9-4b7a-a8ed-3a313efba153"/>
+                    <attribute id="VisualResource" type="guid" value="b746151e-9e53-4c2e-9dbb-aeca2cc519b8"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="5977bb22-cd74-13ac-35b0-229ed71a7049"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5268cb7cg08e0gff89gd001g98c06efc4a12" version="1"/>
+                    <attribute id="IconIdOverride" type="FixedString" value="Xys_Icon"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="216903eb-500f-4837-958b-f070c631c615"/>
+                    <attribute id="VisualResource" type="guid" value="41ba0e8d-2040-4e95-9a4f-f5086c3fc9e9"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

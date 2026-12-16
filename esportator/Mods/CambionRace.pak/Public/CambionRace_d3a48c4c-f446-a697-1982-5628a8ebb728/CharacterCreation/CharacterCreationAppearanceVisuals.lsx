@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="7" revision="1" build="3"/>
+    <region id="CharacterCreationAppearanceVisuals">
+        <node id="root">
+            <children>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h05d5be90g21ebg0b00gb2f6g1c861ab629ef" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="de21f0f1-f8a7-4062-a8c9-4bf2b07722a9"/>
+                    <attribute id="VisualResource" type="guid" value="25a495c5-a7d7-bbba-f3c9-8b0ee2a9e602"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6a4ae9b5g7928g0e77g2c25g3cb5b3563768" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="f9cdb997-a4e9-48bf-ac14-888baeeaeb41"/>
+                    <attribute id="VisualResource" type="guid" value="25a495c5-a7d7-bbba-f3c9-8b0ee2a9e602"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="560691e4-04e8-250f-7dc1-43e8d302168c"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hed03c2a4g94adg5509g9b71g9db0779fa76c" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="46366886-7ee7-4878-9537-c654934bc1f0"/>
+                    <attribute id="VisualResource" type="guid" value="4490e0a0-ef12-a52b-df4b-525257b150d0"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="32f32fdb-bf67-a3c1-8b54-e12e9340ed2c"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf5f80702gf4f0gc957gc2f4g7537a585371f" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="3200f306-a743-44d1-9e43-01ed3c6b6867"/>
+                    <attribute id="VisualResource" type="guid" value="f6663182-593b-6f96-9e16-9b39570b1c75"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3131b9a3-4005-7f0c-a49b-c888054673f0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h502c04e8g4bb6gd12eg6cdeg1b83acfc2dde" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="cc965fd4-c0d5-4dd5-a042-c06c8f692bc8"/>
+                    <attribute id="VisualResource" type="guid" value="6f2032be-157a-2ee9-04cf-88b6d4d6d7fb"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha764c3b6gf356ge0c7g210bg5adf112c20f1" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="f6f9db44-d98a-4b9c-91f0-490e9fcc8a68"/>
+                    <attribute id="VisualResource" type="guid" value="5c8e90c0-4394-d8fe-c233-98bb2c53c720"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="8aa837bf-8a5e-58f2-c7f0-0be34addde03"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2a95aae9gd0fag5c5eg294cg62318e989ecc" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="59e55d46-91c2-488f-9d9f-6da3dcf5ef5c"/>
+                    <attribute id="VisualResource" type="guid" value="ae17209c-eec6-7b07-ead7-006e0795e437"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h03ec5583g172cgbd49g727fg6130d3abd977" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="ba04a72c-c06b-4ed9-a158-2e40d32739cf"/>
+                    <attribute id="VisualResource" type="guid" value="34af1a95-3409-bc01-12f8-74449ad3a717"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="560691e4-04e8-250f-7dc1-43e8d302168c"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hee881334g4a9ag5983g469ag21a2dcc0d9e6" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="3a919ed6-dcdc-4ef6-9ff7-24432bf9e7a8"/>
+                    <attribute id="VisualResource" type="guid" value="d22c18aa-a172-dc14-22fd-bc05e0dc0ed4"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="32f32fdb-bf67-a3c1-8b54-e12e9340ed2c"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9dbfcba9g3408gd916gf031g3403d1d4f3c9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="9f02a863-f9f9-4cd2-9dea-f9f598a7f576"/>
+                    <attribute id="VisualResource" type="guid" value="d3dbf612-e578-df5e-1789-7aeb17789e59"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3131b9a3-4005-7f0c-a49b-c888054673f0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2ebbb070gcf1cge6f0ga059g2bf63fee49e6" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="d5ee939b-d88c-45a6-8a54-fa5202768e60"/>
+                    <attribute id="VisualResource" type="guid" value="46560c3c-972d-a718-6028-95d5e9de2cdd"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7d6c0ffagb789g994dg56efg0d68c10463fc" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="81966a48-a2ac-448a-8877-f89e5abe0294"/>
+                    <attribute id="VisualResource" type="guid" value="17edccb4-d0d4-f6b8-de73-8521b1f77732"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hda2e6782g2388g7f3egc050ga5d9c397a191" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="e35f1485-8270-4b10-b9b9-c8ebca5b5ed4"/>
+                    <attribute id="VisualResource" type="guid" value="120d0ea3-d159-bd86-339c-0c57d1795a66"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h39bbf298g0970g1f64gaea0gc50623df5a2c" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="7a1e8541-05d5-41d0-9eeb-15229b410741"/>
+                    <attribute id="VisualResource" type="guid" value="37a3b724-37c5-669c-f7e9-b34efc25bcf0"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h71496c3eg20e1g7491gb3e0g5cddcc7e93f9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="7dbb4842-4704-4c7e-a6c8-14df5cac961a"/>
+                    <attribute id="VisualResource" type="guid" value="7afee2cc-fa5e-0c0b-2021-4f93c8469cc4"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd5b152f7g46f5g7bdegc956gbedca931d4c9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="8f9c4da0-0f0b-4c79-8c01-e01ef5715fea"/>
+                    <attribute id="VisualResource" type="guid" value="9964e27d-9436-866b-d929-7fc46d7397a3"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7b2d2790g1d75g32edga98bg884c20827e98" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="7fcfb4d9-e6ef-45e7-b583-8769501a596d"/>
+                    <attribute id="VisualResource" type="guid" value="7d8d07dd-d37d-23d2-021f-8e2f7fed31e1"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h779f119fged7eg2983g8471gdaede0b04e11" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="18c2883c-bf7d-4769-8ed8-782d81aeaeec"/>
+                    <attribute id="VisualResource" type="guid" value="9d4f90f1-91ed-5f9a-fbe5-e81d1c7c71d4"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7ee3ad56g2b63gd1bbga0e0gdfdabeb02169" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="f70908f4-f72b-497f-b98d-0abae4988cfd"/>
+                    <attribute id="VisualResource" type="guid" value="824ac4c3-5415-134f-ceff-2c861f9f7e41"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4f751d5cg9341g5942g02ecgd280d3d082ff" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="624e6f01-850f-4351-8f37-6c7bf86d4944"/>
+                    <attribute id="VisualResource" type="guid" value="926c8b87-f5a5-e0ef-e4b4-1a6cb17479fc"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="he25177f6g91fdg68adg76d1g92f2cc4d9992" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="26e4fe2a-69eb-478a-b00c-29c0b1b97251"/>
+                    <attribute id="VisualResource" type="guid" value="fd2f16eb-c4f6-e4a8-005b-7ca61eb24fcc"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2dc46e7bg102ag9f4ag7a2fg67257fa51810" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="b60b726d-363d-44b3-992d-b33c324b98f3"/>
+                    <attribute id="VisualResource" type="guid" value="7ea20422-cf96-9044-1330-29b3b2580e10"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5621ebebgf860g283egbf30gb0c9f8e81d04" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="4193cf5d-1a7c-44d0-af6f-ddf54381188f"/>
+                    <attribute id="VisualResource" type="guid" value="448470e4-e817-b703-ce19-23be181c0ecf"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hff166f44g4e90g2358g6d1bgca6dd04526ff" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="b00aea66-04ad-4e36-95e3-f3ac015e6ede"/>
+                    <attribute id="VisualResource" type="guid" value="b248b2fc-761a-cc50-5dbc-3cb371f431dc"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4639bdb5g3ea7gfd34gf8edgf468910ca4cd" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="02793e5b-54e8-490c-8944-6b4a808f8467"/>
+                    <attribute id="VisualResource" type="guid" value="b35388ba-80cd-dd67-f0da-25cd0210890e"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h04a47c68g4ab4g758cg7674g46bff84cd3dd" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="cf2339e3-b7df-4c16-9e9f-b825af1bcc32"/>
+                    <attribute id="VisualResource" type="guid" value="5ca3be3d-6e2a-8043-b113-1efb8b4d293f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4f965d28gbe4cg938dgb456g6a6f285272ed" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="c82f0c12-ec88-4cd2-bc9a-526c2b8f882e"/>
+                    <attribute id="VisualResource" type="guid" value="00000000-0000-0000-0000-000000000000"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h27619c30g4347g2818g337bg20a1d5fedaf2" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="0376346b-58c5-46e1-a6e0-b1377a63eafd"/>
+                    <attribute id="VisualResource" type="guid" value="10d3e2b9-cde6-a3f8-3ff3-60aa9b0305c1"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hbd6bf62fgcddag831cg363fg9a7b504aa32e" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="1bc37687-ebec-48e7-b524-0ef266846100"/>
+                    <attribute id="VisualResource" type="guid" value="f975dc5b-8bf4-030e-fafd-c7912bcf02e8"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h61763f3dgdfd2g6efdg0795g4dd7d4dd266d" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="0ac76112-d258-4587-9fc9-6c742c87889e"/>
+                    <attribute id="VisualResource" type="guid" value="730bc299-e8e9-f793-aa6a-1baf259cced8"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h391fbb6bg8b08gcf0dg0f98g3a0a97373435" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="252ce11a-c45d-40f8-8b8b-b2f309c0ea22"/>
+                    <attribute id="VisualResource" type="guid" value="fd14d0cb-bd41-a4e7-909b-7b48c9cebd21"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h42cc3db2gf33cg56f3g274fg80e666d8f738" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="545752ac-0601-410e-9b61-5b3c8d26f755"/>
+                    <attribute id="VisualResource" type="guid" value="956c642c-c149-631d-63a3-d9381d8dcff6"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf60559e9g1775g75acg871bgab8dbc583220" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="c30f6b97-d227-43d1-86c6-568de54c9b82"/>
+                    <attribute id="VisualResource" type="guid" value="74d2be57-b105-d21d-bac9-0089c8395455"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h83c6e9d1gc0cbgdd30g5147g88b928892bd9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="347626c5-1883-44bd-885e-c50164e9f7d3"/>
+                    <attribute id="VisualResource" type="guid" value="862d751f-4b69-1d04-42f8-7b0bde9c4230"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1ec398a5g6401g05b6g147bgcd1c551f3a4a" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="73ef84ed-eb2b-4799-abb6-5ae0206d1885"/>
+                    <attribute id="VisualResource" type="guid" value="86a6128a-c071-fa22-11ec-30b02d289117"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7fac92adge3d7g26c6gf4c5gd70cb018df17" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="c1109b7d-2371-446a-b68b-79a145fc6330"/>
+                    <attribute id="VisualResource" type="guid" value="ba3027fe-2428-c897-571a-7a119ef6036b"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha9c0daf6g16a4gc031g9943gd84ae3e04d5e" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="a560169b-a932-40ef-a768-2cb9d7c9ce81"/>
+                    <attribute id="VisualResource" type="guid" value="7b4f2efd-fe61-fb93-a574-7f83ee5d43f2"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="he3b0d734g2aa0ge8ecg78c7g68f3f238ba70" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="39ccb520-974a-4016-9029-0201e8317653"/>
+                    <attribute id="VisualResource" type="guid" value="c9a99104-659c-f348-b02e-5715766df295"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcb4c9005g8669g749bg8e68g72c384cd5a71" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="c96e60f7-43fb-4733-bd44-031c0e4d2f15"/>
+                    <attribute id="VisualResource" type="guid" value="8360686d-bb95-f3cf-827f-0a1f56590a96"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hea34f10bgfb47g7307gcf37g82a9f69f747e" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="ecacc735-f462-4cce-b403-b3222e898771"/>
+                    <attribute id="VisualResource" type="guid" value="dbdfea1e-cff4-65e5-22e9-0a262fe34fe7"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h323c1f47gfd81g60b4g8c61g66e693fa3d24" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="646775d4-e794-43b0-91d1-7910de8d4763"/>
+                    <attribute id="VisualResource" type="guid" value="085a004c-4ee3-88a5-3c91-bb3c0005a243"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h701b2d2dgc31agf3f1g3a70g6f4995e8f6d5" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="f6973701-143e-4ec1-999c-f72dcea68f41"/>
+                    <attribute id="VisualResource" type="guid" value="00000000-0000-0000-0000-000000000000"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="560691e4-04e8-250f-7dc1-43e8d302168c"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9aba7f4bgda24g5dccga6eeg6e3c35d02464" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="e8497587-5b43-432b-abb2-aec2a8487957"/>
+                    <attribute id="VisualResource" type="guid" value="959b33b8-5c84-4511-c4c5-1eb5f2ac65b7"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha2e16614g429fgdd9eg12f3gdcd40f552c15" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="97a69b28-148e-49fa-838a-bd48ae1d3052"/>
+                    <attribute id="VisualResource" type="guid" value="afb26b92-f5ea-bf44-6dcf-c9172481781f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3131b9a3-4005-7f0c-a49b-c888054673f0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd3d49650ged7eg3f77g163eg49f38caf9dcf" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="8aa0a85d-7354-41f3-918a-a678a86e1145"/>
+                    <attribute id="VisualResource" type="guid" value="13afbd7c-e5b0-af81-58ff-2e9745dda035"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="8aa837bf-8a5e-58f2-c7f0-0be34addde03"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8c2dc55agc330g83bcg4894gb010b7481cbc" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="68d72c73-7ab1-469f-a90f-96dc1e01443d"/>
+                    <attribute id="VisualResource" type="guid" value="6aac7836-5879-9c6d-ef44-37e98f84a880"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8f7452b9g0331gcc4ag9c88g21a94d730f25" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="e4cf5182-dfee-45f3-9d28-5b34f9993538"/>
+                    <attribute id="VisualResource" type="guid" value="fdc61468-e94f-8736-d253-9baaa51b88e6"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="32f32fdb-bf67-a3c1-8b54-e12e9340ed2c"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6233bcd1g3b19g7363g0d2dgce47096d5d57" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="45c14a33-5f31-43f9-898a-a2c4245a0676"/>
+                    <attribute id="VisualResource" type="guid" value="c15d3b7c-96ad-844f-8392-85ca415cdd2b"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="560691e4-04e8-250f-7dc1-43e8d302168c"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h34bb19adg6eccg4213ga23dg271b5ab188a7" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="56f7a9b3-fef5-4d75-970a-a6f00c7bc01d"/>
+                    <attribute id="VisualResource" type="guid" value="a78e944c-a549-fb96-2220-7a8b1cb700e7"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h679d85b6gb7b7g398agfdccg34d2f460ebcd" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="1ba75546-a9cd-4f99-982a-e029b6088845"/>
+                    <attribute id="VisualResource" type="guid" value="5b3c6fed-3f7d-10bd-5024-953007bc8373"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3131b9a3-4005-7f0c-a49b-c888054673f0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="heb638846g6cfagd6f1ga08dgf3b258b4ee58" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="96df67bd-90c6-4b31-8534-785ad9920db2"/>
+                    <attribute id="VisualResource" type="guid" value="dd35ed91-934a-9c5b-83d1-a1ee6535d0c1"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="8aa837bf-8a5e-58f2-c7f0-0be34addde03"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf9c21d6eg3d1bg6f14g2cfdg64a056fd745c" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="0ae2822b-b85a-49e6-b0e1-91270f5de9f0"/>
+                    <attribute id="VisualResource" type="guid" value="00562e53-14a8-69aa-bfa4-e588893192f8"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="223cd210-3a81-f5e2-145a-6fb78f6e6b2b"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h87d8d17ag2250g1443ga366gc412faacf365" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="4184fa9c-2808-4dec-9190-034d3667ee00"/>
+                    <attribute id="VisualResource" type="guid" value="eb5f8ae9-b887-147c-7e45-09435545e869"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="32f32fdb-bf67-a3c1-8b54-e12e9340ed2c"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8b06341dg1b1age70cg30b6gdda6faa53a0b" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="1da625c4-2f57-486a-b9d7-951e4008e231"/>
+                    <attribute id="VisualResource" type="guid" value="f9f6c555-d10b-131c-06b0-1fe43e044e5b"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h79d2df6cgde82g87fag6b9cgc056ee577ffa" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="8dbded99-a4f3-44ee-84c3-dcbcb03d86b5"/>
+                    <attribute id="VisualResource" type="guid" value="c64913c5-b53b-27d8-16b5-0ad1ba56156f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf168d39dg4dfag6d1cg48dbg806f81d3b2bb" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="4a78e627-3ea6-4d33-a5a8-49c43399750a"/>
+                    <attribute id="VisualResource" type="guid" value="cad0f431-a80b-10cd-f8ac-cd7bb40ab91a"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc67b42ffg940aga9a9g0ed4g92d00ccbf4c9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="2125a212-19c4-4dff-a5dc-8ede25163211"/>
+                    <attribute id="VisualResource" type="guid" value="133f43bf-8d20-0b06-4d52-71c243468a5c"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="he2959a23ged60g5088g5761g93512dc9224e" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="5ef267e1-b5a4-4ea5-929e-440ac6d17b4b"/>
+                    <attribute id="VisualResource" type="guid" value="80681125-657d-d46d-ad76-b93637127f81"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha1f6aea3g4d70g7115g4d4fgb6f539971152" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="6d685585-6ad7-462b-9844-3337c3c12c2c"/>
+                    <attribute id="VisualResource" type="guid" value="6595115a-c4e6-cc0f-45f2-a069ee36bf7c"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd41b57a1g65f4gcc2dg8813g5a091092692e" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="94eb3ab7-8431-4d24-b699-3682ee4ed87d"/>
+                    <attribute id="VisualResource" type="guid" value="38607147-534e-5689-a9b2-ff85ea44195b"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hde0d1c70g4e20g21d6gf7e4g7efff067de90" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="bbcee215-db3c-475b-8377-8bddf37492dd"/>
+                    <attribute id="VisualResource" type="guid" value="5a09de8f-ad09-c9e0-4c88-a17b23558b9c"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcdae49cage90fge773gb452g1a5343a782cc" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="5202a6ef-9e2c-4f65-83c1-b03a4c3a95a5"/>
+                    <attribute id="VisualResource" type="guid" value="30970377-a629-91de-27fb-d73bc65462a2"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7b90f6b6g0034g8fc7g4003g1985473b1e90" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="59243eff-7980-40ae-b323-ed0f9941525e"/>
+                    <attribute id="VisualResource" type="guid" value="9f860236-2c95-ff25-5d41-e74fa68fb9e9"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hbbbc8264g11e9g6115g9d75gfb9d9b775cb4" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="5eb0d97a-68c9-4bd0-b4d2-8a7567f2e226"/>
+                    <attribute id="VisualResource" type="guid" value="ef9685c4-9e5e-597d-a59d-e9014f171702"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9bb3bfc5g3f1fg31c5g681agb1e140182fc8" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="e9fbbb5a-0b3f-4f22-88ba-7192864ba1ba"/>
+                    <attribute id="VisualResource" type="guid" value="3e4495ce-f34f-4923-4031-4ad0ea499ca4"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc8d9dc5bg2fabge7e3gbadbg1a30ce467aba" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="59ff4ce4-4bcb-4cb0-9915-a0b1f145c448"/>
+                    <attribute id="VisualResource" type="guid" value="dd3ba412-3f4d-63e3-cd9c-ffc8d75b5264"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5fd9910eg5347gb779g2f91g3a7523c2b098" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="082e6181-aeb3-4690-8d8b-af1f4ac96476"/>
+                    <attribute id="VisualResource" type="guid" value="95266fb8-7a18-74b0-46eb-a92671791e64"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h08c55e3fg9ee1g01d5g98eegc6d4b0baf419" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="2d6a30c2-1426-42d6-aad9-2a3754c5cb4a"/>
+                    <attribute id="VisualResource" type="guid" value="92db8474-56bd-22a4-03ec-b79cd4767c06"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1ef997b3gc61dgcd12gdfe7gd63f36f543b7" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="01310155-d4dd-489e-b573-510559cbf5e4"/>
+                    <attribute id="VisualResource" type="guid" value="00000000-0000-0000-0000-000000000000"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8456bdeeg346cg2257g4c0cg4d7a4f24ffd0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="6a360c91-84ad-4300-8270-87ee570a3e55"/>
+                    <attribute id="VisualResource" type="guid" value="c6aa9639-8d37-2aa7-8820-4ff1e5b79551"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h79fd3c1ag7972g9194ga961gb98753dcd8bc" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="1eefdf37-a128-4917-aaed-42e6fd3edd5c"/>
+                    <attribute id="VisualResource" type="guid" value="bdcfc319-0930-10d1-3cf4-2384aae8b528"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2a5994f8ga084g5cccgdf35g9833e10ecaf8" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="8f2f9e53-e051-4c54-a2a4-9167f00b1a3a"/>
+                    <attribute id="VisualResource" type="guid" value="7760b484-6ea1-15eb-1381-1f80e3c29787"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf390e1cbg0bcbgf437g2d0ag8563ee3dccd0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="c7a1141c-0d25-403d-a1b3-d3da26e2be81"/>
+                    <attribute id="VisualResource" type="guid" value="cc052ad9-d4b1-4f23-f0ab-9b3f4a9fecbe"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd506dff7g7244g1f19g7821ge0afff3978d9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="77db26ad-0d8e-45af-8e10-1d570ba2f4e5"/>
+                    <attribute id="VisualResource" type="guid" value="4defcd60-6a3e-0056-cf95-3e4ecf88cab6"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h94828f36g264fg625ag271fga618b11040b1" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="aaf846f9-4bfc-47d5-97ef-30a615c65c90"/>
+                    <attribute id="VisualResource" type="guid" value="a12d36a2-681b-4e1e-d524-91eacb96c7b7"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h24075f3cgf348g3d4fgb4eagd3467209a9c0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="5dde3a8e-72a1-4ebc-aedb-8c6269fdfd78"/>
+                    <attribute id="VisualResource" type="guid" value="4c13caa8-ffc6-5115-d13f-f213fca6189f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4c468f46g5b5bgfc0bg6bb8g5161577f22a8" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="229f651e-9103-4591-a010-5a3e1f0edf34"/>
+                    <attribute id="VisualResource" type="guid" value="5e0313b8-5c1e-cbc8-3bcc-5450e49436d5"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h595ecc8cg8ecfg00c8g15a6ge5aaa1e29244" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="02b15874-74b7-43b7-a9ec-0c4f7f5f677b"/>
+                    <attribute id="VisualResource" type="guid" value="25d4ff6a-9c0e-3688-10e5-a31d1fce35b2"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha32948a9ga0d5gcc33g1d76gfae91edc0a72" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="87512dc1-c525-4590-ac64-54ad7159b5ce"/>
+                    <attribute id="VisualResource" type="guid" value="8278fe7b-4f0a-05be-f68f-8992614c9665"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h57d62af2gde66ge8a2gfcdfg0dd3ac7c291b" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="1f93aa1e-e669-4919-bbba-1a18eb05da68"/>
+                    <attribute id="VisualResource" type="guid" value="28bfb33d-c952-1696-234e-81955e0bc1d9"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd40d47acg907dgae51g98c6g8524b125576a" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="3af34ada-76e4-4906-b908-f123100c89ba"/>
+                    <attribute id="VisualResource" type="guid" value="0a4f4cae-b980-c4a5-ba89-57e4134064ec"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h10b4be0eg0b2cgb91eg5fb5g90298e0f6009" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="12309a8a-3599-4345-bac2-8b9b319156c6"/>
+                    <attribute id="VisualResource" type="guid" value="b5b03778-4d03-404f-ffbe-b11254865470"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4199de58gb052g8b62g2e73g9d7b658d1281" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="c80c2b0e-c17d-4f4d-8cc7-7f427a760b11"/>
+                    <attribute id="VisualResource" type="guid" value="97ef96ad-3acb-fbca-959b-ee4dd096af36"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3f204d62g5313gfadag84d8g1e8179f8dee0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="840352b4-0aac-4394-8cf0-e85942fa243f"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
+                    <attribute id="UUID" type="guid" value="08e55631-df66-4e5a-b54e-1d994da88f68"/>
+                    <attribute id="VisualResource" type="guid" value="00000000-0000-0000-0000-000000000000"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

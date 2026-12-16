@@ -1,0 +1,724 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="328" />
+  <region id="CharacterCreationAppearanceVisuals">
+    <node id="root">
+      <children>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc04e74cfg557eg4ed4gbc18g50db57f873c3" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="e3ef5096-c7a9-4eda-b6c2-11bfc1085006" />
+					
+                    <attribute id="VisualResource" type="guid" value="55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR DROW
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc04e74cfg557eg4ed4gbc18g50db57f873c3" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="6ca34bcf-2d93-455b-b365-869b0d18b1cc" />
+					
+                    <attribute id="VisualResource" type="guid" value="55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR H-ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc04e74cfg557eg4ed4gbc18g50db57f873c3" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="489fd181-7e1b-4023-90bb-ec53e45e470b" />
+					
+                    <attribute id="VisualResource" type="guid" value="55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR HUMAN
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9de18ea9g72efg4c8cga633g4a6212bdc26f" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_d0142863-5158-4b9f-bc1e-30e3bb33f121" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="a013ce99-2bde-453e-9a58-ee86aaa93b49" />
+					
+                    <attribute id="VisualResource" type="guid" value="d0142863-5158-4b9f-bc1e-30e3bb33f121" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR TIEF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf9c450b4gb3d0g48cfgb56eg1bb5f65754b2" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_d7345c9a-0866-4052-bcc7-4a11b47c0816" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="c67bfce3-0c62-473b-abee-6e6285c1ebdc" />
+					
+                    <attribute id="VisualResource" type="guid" value="d7345c9a-0866-4052-bcc7-4a11b47c0816" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR ELF
+                    <attribute id="BodyShape" type="uint8" value="1" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5b14fb86gdb19g4d13ga755ge829d83ef160" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="11a5325f-b662-4bc6-b709-749de521b27e" />
+					
+                    <attribute id="VisualResource" type="guid" value="b738a809-26e1-4c59-bf7e-cafa35734523" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR DROW
+                    <attribute id="BodyShape" type="uint8" value="1" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5b14fb86gdb19g4d13ga755ge829d83ef160" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="9f2b9824-528f-47e5-ae2f-b8c14396a82d" />
+					
+                    <attribute id="VisualResource" type="guid" value="b738a809-26e1-4c59-bf7e-cafa35734523" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR H-ELF
+                    <attribute id="BodyShape" type="uint8" value="1" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5b14fb86gdb19g4d13ga755ge829d83ef160" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_55cb1fc1-8f04-4002-b4bc-2a88962aa338" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="dfe573f8-c485-4463-ba89-27d294635d02" />
+					
+                    <attribute id="VisualResource" type="guid" value="b738a809-26e1-4c59-bf7e-cafa35734523" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERYMOR HUMAN
+                    <attribute id="BodyShape" type="uint8" value="1" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h737c86c7g429eg45d4gb1d3gad8ba8ac28bc" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_d0142863-5158-4b9f-bc1e-30e3bb33f121" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="c558d693-b5f1-45dc-a272-6fa42af5141c" />
+					
+                    <attribute id="VisualResource" type="guid" value="fbe334b6-4d1e-485c-bba1-b4c3c710ae52" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERON ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb1275edegbb8eg43a5ga8d0g5a828c33f39a" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_8010935d-3990-452c-8b2e-62003ae261fe" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="74df3762-554b-40a1-ae5c-8e72174ca5f2" />
+					
+                    <attribute id="VisualResource" type="guid" value="8010935d-3990-452c-8b2e-62003ae261fe" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERON DROW
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb1275edegbb8eg43a5ga8d0g5a828c33f39a" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_8010935d-3990-452c-8b2e-62003ae261fe" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="b768b748-eea3-4cfa-a14e-572b0f7cacea" />
+					
+                    <attribute id="VisualResource" type="guid" value="8010935d-3990-452c-8b2e-62003ae261fe" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERON H-ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb1275edegbb8eg43a5ga8d0g5a828c33f39a" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_8010935d-3990-452c-8b2e-62003ae261fe" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="8010935d-3990-452c-8b2e-62003ae261fe" />
+					
+                    <attribute id="VisualResource" type="guid" value="8010935d-3990-452c-8b2e-62003ae261fe" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERON HUMAN
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h90020e6agc643g4189g999agbdea8251e714" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_a1f97917-ba09-4618-9875-8bb6d8b0a8b8" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="a3a0ac9f-fd4a-4171-9f90-7d7f28c46cae" />
+					
+                    <attribute id="VisualResource" type="guid" value="a1f97917-ba09-4618-9875-8bb6d8b0a8b8" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AERON TIEF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h10cf1d9egb4b2g4f3fg8b4bgdd4aa58fb35f" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_698e5c72-cc8b-4221-8032-609760b2ba11" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="c81e16ed-bca5-49b6-bccf-17874e97a0d9" />
+					
+                    <attribute id="VisualResource" type="guid" value="698e5c72-cc8b-4221-8032-609760b2ba11" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VAHAELAR ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1f604798g8cc0g436cg86a7gdd3f2b7c24e7" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_df8f7838-de15-4948-b73f-741638df9d91" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="43a17d2e-6576-4d49-b081-94601f8cf08c" />
+					
+                    <attribute id="VisualResource" type="guid" value="df8f7838-de15-4948-b73f-741638df9d91" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VAHAELAR DROW
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1f604798g8cc0g436cg86a7gdd3f2b7c24e7" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_df8f7838-de15-4948-b73f-741638df9d91" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="25d66d60-5d73-4a4b-94f8-0314ff8f2f94" />
+					
+                    <attribute id="VisualResource" type="guid" value="df8f7838-de15-4948-b73f-741638df9d91" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VAHAELAR H-ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1f604798g8cc0g436cg86a7gdd3f2b7c24e7" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_df8f7838-de15-4948-b73f-741638df9d91" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="2f0b5bbd-28f1-4a88-82e1-3e83af50bd44" />
+					
+                    <attribute id="VisualResource" type="guid" value="df8f7838-de15-4948-b73f-741638df9d91" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VAHAELAR HUMAN
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1f05d4e4g1344g4df9ga196gb31ba9852a6f" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_bf913bed-22e5-4515-995c-956622949d88" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="d89ac5f3-fc42-48d5-9909-e7cc0ae5d0dd" />
+					
+                    <attribute id="VisualResource" type="guid" value="bf913bed-22e5-4515-995c-956622949d88" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VAHAELAR TIEF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="0" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hab5f0131g4736g476cg9e49g461f1fb08b10" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="0_Head_7b5f3f32-891a-4a4c-9669-b76615f29959" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="74f1a501-9fc9-4a0a-af5d-6a6a5f735e1b" />
+					
+                    <attribute id="VisualResource" type="guid" value="7b5f3f32-891a-4a4c-9669-b76615f29959" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VIS ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7ca8fef6gfa57g4929gbfc5gd4b1b409c7a3" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_69aa7cdc-9365-4a51-a61f-58159fe9daea" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="9487e2f7-5e1e-48c6-a49c-af9ae61ac2c2" />
+					
+                    <attribute id="VisualResource" type="guid" value="69aa7cdc-9365-4a51-a61f-58159fe9daea" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VIS DROW
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7ca8fef6gfa57g4929gbfc5gd4b1b409c7a3" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_69aa7cdc-9365-4a51-a61f-58159fe9daea" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="73c111c6-6539-4c5a-b7f6-b0d265f6d5a5" />
+					
+                    <attribute id="VisualResource" type="guid" value="69aa7cdc-9365-4a51-a61f-58159fe9daea" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VIS H-ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7ca8fef6gfa57g4929gbfc5gd4b1b409c7a3" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_69aa7cdc-9365-4a51-a61f-58159fe9daea" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="3850460e-9a8f-46b9-a00b-182258ffa35d" />
+					
+                    <attribute id="VisualResource" type="guid" value="69aa7cdc-9365-4a51-a61f-58159fe9daea" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VIS HUMAN
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb4d532b8g185ag4dcag8134g27f38616bed0" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_8b903ee5-947f-49d4-a6c5-bcaae5c41bf5" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="b793cc22-c5f5-490d-9b56-e3481f300d9f" />
+					
+                    <attribute id="VisualResource" type="guid" value="8b903ee5-947f-49d4-a6c5-bcaae5c41bf5" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> VIS TIEF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7754a359g984dg44ecga83cge6baf8f1e573" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_24cbd6c3-5b59-4ac7-8de5-c8d7de499725" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="938c9efe-c306-4220-8245-0d4a7d201313" />
+					
+                    <attribute id="VisualResource" type="guid" value="24cbd6c3-5b59-4ac7-8de5-c8d7de499725" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AEYLA ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6681d349g07e3g44b9g87e5gd9fa46536212" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_8b16ec98-acec-4756-b1b9-c95da87d4512" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="24ffd619-a24f-4dbc-977f-3c4698f4cc9f" />
+					
+                    <attribute id="VisualResource" type="guid" value="8b16ec98-acec-4756-b1b9-c95da87d4512" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AEYLA DROW
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6681d349g07e3g44b9g87e5gd9fa46536212" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_8b16ec98-acec-4756-b1b9-c95da87d4512" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="3916fd57-5151-480e-b55b-d2aea101d65d" />
+					
+                    <attribute id="VisualResource" type="guid" value="8b16ec98-acec-4756-b1b9-c95da87d4512" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AEYLA H-ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6681d349g07e3g44b9g87e5gd9fa46536212" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_8b16ec98-acec-4756-b1b9-c95da87d4512" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="c8948a33-3fb8-411a-8cb2-34cbf03fcec2" />
+					
+                    <attribute id="VisualResource" type="guid" value="8b16ec98-acec-4756-b1b9-c95da87d4512" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AEYLA HUMAN
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6215d3faga708g40c6g9d85g7ec3816b730e" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_354a47f2-5c7c-490f-9e39-6d6b37524c11" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="d427d925-5ce6-434d-9ce4-a71c6377311f" />
+					
+                    <attribute id="VisualResource" type="guid" value="354a47f2-5c7c-490f-9e39-6d6b37524c11" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> AEYLA TIEF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h95f28927gcd56g4c3eg94eeg0eefac156f59" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_c1b3bc5f-d3e8-4c84-822a-58fba88db819" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="eb411bed-aa83-43c2-8e59-e1c9046ec5aa" />
+					
+                    <attribute id="VisualResource" type="guid" value="c1b3bc5f-d3e8-4c84-822a-58fba88db819" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> GWEN ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf179e703g396bg41d6g94dcga4e43063c56f" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_b82e492b-9227-4fd7-a21f-aa6f94bb5ecc" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="aa6439be-1154-4564-b7e9-f342d16da5b7" />
+					
+                    <attribute id="VisualResource" type="guid" value="b82e492b-9227-4fd7-a21f-aa6f94bb5ecc" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> GWEN DROW
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf179e703g396bg41d6g94dcga4e43063c56f" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_b82e492b-9227-4fd7-a21f-aa6f94bb5ecc" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="0fe9a5d7-b641-47d3-a930-0001b7f19e36" />
+					
+                    <attribute id="VisualResource" type="guid" value="b82e492b-9227-4fd7-a21f-aa6f94bb5ecc" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> GWEN H-ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf179e703g396bg41d6g94dcga4e43063c56f" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_b82e492b-9227-4fd7-a21f-aa6f94bb5ecc" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="f1db978a-b460-4c1d-bd19-2cd9588629a5" />
+					
+                    <attribute id="VisualResource" type="guid" value="b82e492b-9227-4fd7-a21f-aa6f94bb5ecc" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> REN ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc64ec65ag7efbg41e7g970egb8b1b77d218d" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_8734c4db-c3dc-4a80-9ebe-3fa2e1a761db" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="9839c229-9092-458c-a473-ddc94d4a8ed2" />
+					
+                    <attribute id="VisualResource" type="guid" value="8734c4db-c3dc-4a80-9ebe-3fa2e1a761db" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> REN DROW
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc64ec65ag7efbg41e7g970egb8b1b77d218d" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_8734c4db-c3dc-4a80-9ebe-3fa2e1a761db" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="7f6ffd49-c5a8-491f-a0f8-b44a4ac57f5f" />
+					
+                    <attribute id="VisualResource" type="guid" value="8734c4db-c3dc-4a80-9ebe-3fa2e1a761db" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> REN H-ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc64ec65ag7efbg41e7g970egb8b1b77d218d" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_8734c4db-c3dc-4a80-9ebe-3fa2e1a761db" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="4845a961-9b3a-4231-919e-bd1a84d87b87" />
+					
+                    <attribute id="VisualResource" type="guid" value="8734c4db-c3dc-4a80-9ebe-3fa2e1a761db" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> REN HUMAN
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9fbe7173g400eg457egbb46ge93892ed5a6f" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_918e4a88-c4a8-4ccb-9385-6dfe7e69d35c" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="06fc4d74-5452-4a93-bbcf-ffdf5f81ecab" />
+					
+                    <attribute id="VisualResource" type="guid" value="918e4a88-c4a8-4ccb-9385-6dfe7e69d35c" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> REN TIF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfbed1b00g1af9g470dga07cg3b8862630bcd" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_529ebf8e-229d-4a75-ad5f-ec1bc08ce4c1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="ff41d48b-b0a9-41ef-a5c5-1db2d60e7aef" />
+					
+                    <attribute id="VisualResource" type="guid" value="529ebf8e-229d-4a75-ad5f-ec1bc08ce4c1" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> FREYJA ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha7f55eb9g593dg4008g8a28g62754294578e" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_146e1ec9-a540-4381-b048-53d27b52fcf7" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="cecef386-4a50-4639-8c7b-e0f2260a798c" />
+					
+                    <attribute id="VisualResource" type="guid" value="146e1ec9-a540-4381-b048-53d27b52fcf7" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> FREYJA DROW
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha7f55eb9g593dg4008g8a28g62754294578e" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_146e1ec9-a540-4381-b048-53d27b52fcf7" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="f51e1c10-f3ba-449d-881c-e615c5c41cb7" />
+					
+                    <attribute id="VisualResource" type="guid" value="146e1ec9-a540-4381-b048-53d27b52fcf7" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> FREYJA H-ELF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha7f55eb9g593dg4008g8a28g62754294578e" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_146e1ec9-a540-4381-b048-53d27b52fcf7" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="af58aa1c-4e02-4dc8-a583-658e9b23f6da" />
+					
+                    <attribute id="VisualResource" type="guid" value="146e1ec9-a540-4381-b048-53d27b52fcf7" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> FREYJA HUMAN
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb7da5403g066eg4c4ag8aa5gc9334f2cc01a" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_e92cb5e2-7249-484f-bc16-6637bb2f1970" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="6e64a4d2-b5aa-4919-9e60-4029254e35a4" />
+					
+                    <attribute id="VisualResource" type="guid" value="e92cb5e2-7249-484f-bc16-6637bb2f1970" />
+					
+					</node>
+        <node id="CharacterCreationAppearanceVisual"> FREYJA TIF
+                    <attribute id="BodyShape" type="uint8" value="0" />
+					
+                    <attribute id="BodyType" type="uint8" value="1" />
+					
+                    <attribute id="DefaultSkinColor" type="guid" value="39949ade-52c7-d562-df3f-52da62275e26" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h81d8ad41gf062g4c3dg8f0agdd40adee8fc3" version="1" />
+					
+                    	<attribute id="IconIdOverride" type="FixedString" value="1_Head_67b92bca-a79b-4672-b516-e2207c414887" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="033a7f2b-d163-450d-868d-e02000e8a37d" />
+					
+                    <attribute id="VisualResource" type="guid" value="67b92bca-a79b-4672-b516-e2207c414887" />
+					
+					</node>
+      </children>
+    </node>
+  </region>
+</save>

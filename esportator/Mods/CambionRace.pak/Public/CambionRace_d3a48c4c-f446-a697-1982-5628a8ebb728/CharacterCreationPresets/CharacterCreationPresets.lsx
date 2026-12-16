@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="7" revision="1" build="3"/>
+    <region id="CharacterCreationPresets">
+        <node id="root">
+            <children>
+                <node id="CharacterCreationPreset">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="CloseUpA" type="LSString" value="HUM_MB_Camera_Closeup_A"/>
+                    <attribute id="CloseUpB" type="LSString" value="HUM_MB_Camera_Closeup_B"/>
+                    <attribute id="Overview" type="LSString" value="HUM_MB_Camera_Overview_A"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="RootTemplate" type="guid" value="e19df365-1b2a-4ec4-86de-30f9af59819f"/>
+                    <attribute id="SubRaceUUID" type="guid" value="3b9ecf9d-fadd-48d2-84a1-f40583ddfe20"/>
+                    <attribute id="UUID" type="guid" value="29e444f4-6d42-47ba-9623-2bf6ce547635"/>
+                    <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+                </node>
+                <node id="CharacterCreationPreset">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="CloseUpA" type="LSString" value="TIF_M_Camera_Closeup_A"/>
+                    <attribute id="CloseUpB" type="LSString" value="TIF_M_Camera_Closeup_B"/>
+                    <attribute id="Overview" type="LSString" value="TIF_M_Camera_Overview_A"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="RootTemplate" type="guid" value="d7915911-2ff1-446c-87e9-f2bf87c68299"/>
+                    <attribute id="SubRaceUUID" type="guid" value="3b9ecf9d-fadd-48d2-84a1-f40583ddfe20"/>
+                    <attribute id="UUID" type="guid" value="f9822bbc-457c-4269-b7e4-d84470de453e"/>
+                    <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+                </node>
+                <node id="CharacterCreationPreset">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="CloseUpA" type="LSString" value="TIF_F_Camera_Closeup_A"/>
+                    <attribute id="CloseUpB" type="LSString" value="TIF_F_Camera_Closeup_B"/>
+                    <attribute id="Overview" type="LSString" value="TIF_F_Camera_Overview_A"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="RootTemplate" type="guid" value="f9ffc996-ca97-47c7-9089-34409a67989c"/>
+                    <attribute id="SubRaceUUID" type="guid" value="3b9ecf9d-fadd-48d2-84a1-f40583ddfe20"/>
+                    <attribute id="UUID" type="guid" value="ec4c38b2-f72d-4fdf-ad0f-07c3b1c14852"/>
+                    <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+                </node>
+                <node id="CharacterCreationPreset">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="CloseUpA" type="LSString" value="HUM_FB_Camera_Closeup_A"/>
+                    <attribute id="CloseUpB" type="LSString" value="HUM_FB_Camera_Closeup_B"/>
+                    <attribute id="Overview" type="LSString" value="HUM_FB_Camera_Overview_A"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="RootTemplate" type="guid" value="2cc6ef65-3ee4-4744-9313-24b214f137a8"/>
+                    <attribute id="SubRaceUUID" type="guid" value="3b9ecf9d-fadd-48d2-84a1-f40583ddfe20"/>
+                    <attribute id="UUID" type="guid" value="fa25f967-6fe2-4ab2-ac7e-16a616fbb203"/>
+                    <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+                </node>
+                <node id="CharacterCreationPreset">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="CloseUpA" type="LSString" value="TIF_F_Camera_Closeup_A"/>
+                    <attribute id="CloseUpB" type="LSString" value="TIF_F_Camera_Closeup_B"/>
+                    <attribute id="Overview" type="LSString" value="TIF_F_Camera_Overview_A"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="RootTemplate" type="guid" value="065276c8-6a39-46ed-a48f-9913f116263e"/>
+                    <attribute id="SubRaceUUID" type="guid" value="9c08e109-20f1-4e82-9637-ced7234941ec"/>
+                    <attribute id="UUID" type="guid" value="8309d4e6-589d-4478-9a15-f4199729a7b2"/>
+                    <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+                </node>
+                <node id="CharacterCreationPreset">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="CloseUpA" type="LSString" value="TIF_F_Camera_Closeup_A"/>
+                    <attribute id="CloseUpB" type="LSString" value="TIF_F_Camera_Closeup_B"/>
+                    <attribute id="Overview" type="LSString" value="TIF_F_Camera_Overview_A"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="RootTemplate" type="guid" value="84e59c18-d9ed-4d49-83f5-28f8c7f6a5a0"/>
+                    <attribute id="SubRaceUUID" type="guid" value="9c08e109-20f1-4e82-9637-ced7234941ec"/>
+                    <attribute id="UUID" type="guid" value="af286cdb-b017-40b3-bda7-3c58f35f4d46"/>
+                    <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+                </node>
+                <node id="CharacterCreationPreset">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="CloseUpA" type="LSString" value="TIF_F_Camera_Closeup_A"/>
+                    <attribute id="CloseUpB" type="LSString" value="TIF_F_Camera_Closeup_B"/>
+                    <attribute id="Overview" type="LSString" value="TIF_F_Camera_Overview_A"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="RootTemplate" type="guid" value="56cd6984-c446-4b96-ad11-b381fb73a0b8"/>
+                    <attribute id="SubRaceUUID" type="guid" value="9c08e109-20f1-4e82-9637-ced7234941ec"/>
+                    <attribute id="UUID" type="guid" value="2cdb6fd3-4c45-4e51-83f5-942a792fa64d"/>
+                    <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+                </node>
+                <node id="CharacterCreationPreset">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="CloseUpA" type="LSString" value="TIF_F_Camera_Closeup_A"/>
+                    <attribute id="CloseUpB" type="LSString" value="TIF_F_Camera_Closeup_B"/>
+                    <attribute id="Overview" type="LSString" value="TIF_F_Camera_Overview_A"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="RootTemplate" type="guid" value="a14a8b10-06e5-4cff-8d85-e78dce5f5291"/>
+                    <attribute id="SubRaceUUID" type="guid" value="9c08e109-20f1-4e82-9637-ced7234941ec"/>
+                    <attribute id="UUID" type="guid" value="e909c20f-ff56-4a98-9a86-1218053e2f1c"/>
+                    <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
