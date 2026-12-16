@@ -427,6 +427,14 @@ def special_material(name, color, roughness, metallic=0.0):
 
 
 def assign_mesh_material(obj, main_mat, model_name):
+    # Divine/GLB may already provide the original BG3 material, including
+    # image nodes and per-face material indices. Never destroy those slots:
+    # doing so flattened every mesh to one generic material and discarded
+    # the material assignments imported from the GR2.
+    existing = [m for m in obj.data.materials if m is not None]
+    if existing:
+        return
+
     n = obj.name.casefold()
     if "mouth_interior" in n or "tongue" in n:
         mat = special_material("BG3_Mouth_Interior", (0.22, 0.035, 0.045), 0.48)
@@ -438,7 +446,6 @@ def assign_mesh_material(obj, main_mat, model_name):
         mat = special_material("BG3_Eyelashes", (0.045, 0.018, 0.014), 0.65)
     else:
         mat = main_mat
-    obj.data.materials.clear()
     obj.data.materials.append(mat)
 
 
