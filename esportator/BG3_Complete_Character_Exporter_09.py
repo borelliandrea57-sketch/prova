@@ -563,12 +563,23 @@ def create_material(name, kind, png_maps):
                                            (0.24, 0.12, 0.08), 0.10, "HMVY melanin/freckles")
             base_color_output = tint_layer(base_color_output, channel(hmvy, "Blue"),
                                            (0.28, 0.34, 0.42), 0.045, "HMVY veins")
+            base_color_output = tint_layer(base_color_output, hmvy.outputs["Alpha"],
+                                           (0.46, 0.37, 0.22), 0.035, "HMVY yellowing")
         if clea:
             base_color_output = tint_layer(base_color_output, channel(clea, "Green"),
                                            (0.12, 0.055, 0.035), 0.65, "CLEA eyebrows")
             base_color_output = tint_layer(base_color_output, channel(clea, "Blue"),
                                            (0.42, 0.12, 0.13), 0.48, "CLEA lips")
         if msk:
+            # Green stores pigmentation intensity (lighter = less pigment).
+            inverse_pigment = nodes.new("ShaderNodeMath")
+            inverse_pigment.operation = "SUBTRACT"
+            inverse_pigment.inputs[0].default_value = 1.0
+            links.new(channel(msk, "Green"), inverse_pigment.inputs[1])
+            base_color_output = tint_layer(base_color_output, inverse_pigment.outputs[0],
+                                           (0.25, 0.12, 0.085), 0.075, "MSK pigmentation")
+            base_color_output = tint_layer(base_color_output, channel(msk, "Red"),
+                                           (0.42, 0.28, 0.20), 0.12, "MSK non-skin/keratin")
             base_color_output = tint_layer(base_color_output, channel(msk, "Blue"),
                                            (0.30, 0.11, 0.12), 0.18, "MSK tear/lip lines")
 
@@ -579,10 +590,24 @@ def create_material(name, kind, png_maps):
             multiply = nodes.new("ShaderNodeMixRGB")
             multiply.blend_type = "MULTIPLY"
             multiply.inputs["Fac"].default_value = 0.32
-            multiply.label = "BG3 ambient occlusion"
+            multiply.label = "BG3 physical-map ambient occlusion"
             links.new(base_color_output, multiply.inputs["Color1"])
             links.new(ao.outputs["Color"], multiply.inputs["Color2"])
             base_color_output = multiply.outputs["Color"]
+
+        # CLEA alpha is the face/body ambient-occlusion channel.
+        if clea and kind in {"skin", "standard"}:
+            combine_ao = nodes.new("ShaderNodeCombineColor")
+            combine_ao.mode = "RGB"
+            for socket_name in ("Red", "Green", "Blue"):
+                links.new(clea.outputs["Alpha"], combine_ao.inputs[socket_name])
+            clea_ao_mix = nodes.new("ShaderNodeMixRGB")
+            clea_ao_mix.blend_type = "MULTIPLY"
+            clea_ao_mix.inputs["Fac"].default_value = 0.22
+            clea_ao_mix.label = "BG3 CLEA ambient occlusion"
+            links.new(base_color_output, clea_ao_mix.inputs["Color1"])
+            links.new(combine_ao.outputs["Color"], clea_ao_mix.inputs["Color2"])
+            base_color_output = clea_ao_mix.outputs["Color"]
 
         # BG3 hair presets expose a separate highlight tint. Use the brighter
         # regions of the BM as a restrained mask rather than tinting every strand.
