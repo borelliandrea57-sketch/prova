@@ -131,7 +131,7 @@ def parse_vector_value(value):
     if value is None:
         return None
     try:
-        values = [float(x) for x in re.findall(r"[-+]?(?:\\d+\\.?\\d*|\\.\\d+)(?:[eE][-+]?\\d+)?", str(value))]
+        values = [float(x) for x in re.findall(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?", str(value))]
         return values[:3] if len(values) >= 3 else None
     except Exception:
         return None
