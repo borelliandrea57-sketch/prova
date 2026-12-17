@@ -401,7 +401,11 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
                 rgb = im.convert("RGB")
                 st = ImageStat.Stat(rgb)
                 gray = max(st.mean) - min(st.mean) < 4 and max(st.stddev) - min(st.stddev) < 4
-                if gray and model["kind"] in {"skin", "hair", "horn"}:
+                # Character-creation presets are shader tints in BG3. Apply
+                # them even when the BM contains some baked colour; otherwise
+                # the extracted white/neutral hair and horn material wins.
+                has_saved_tint = bool(model.get("color_override"))
+                if model["kind"] in {"skin", "hair", "horn"} and (gray or has_saved_tint):
                     r, g, b, a = im.split()
                     rr = r.point(lambda v: max(0, min(255, int(v * tint[0]))))
                     gg = g.point(lambda v: max(0, min(255, int(v * tint[1]))))
@@ -568,6 +572,32 @@ def create_material(name, kind, png_maps):
                                            (0.30, 0.11, 0.12), 0.18, "MSK tear/lip lines")
 
     if base_color_output is not None:
+        # PM blue is ambient occlusion; keep the creases and contact shading.
+        ao = image_node(nodes, png_maps.get("ao"), "BG3 PM - Ambient Occlusion", True, (-600, 700))
+        if ao:
+            multiply = nodes.new("ShaderNodeMixRGB")
+            multiply.blend_type = "MULTIPLY"
+            multiply.inputs["Fac"].default_value = 0.32
+            multiply.label = "BG3 ambient occlusion"
+            links.new(base_color_output, multiply.inputs["Color1"])
+            links.new(ao.outputs["Color"], multiply.inputs["Color2"])
+            base_color_output = multiply.outputs["Color"]
+
+        # BG3 hair presets expose a separate highlight tint. Use the brighter
+        # regions of the BM as a restrained mask rather than tinting every strand.
+        highlight = appearance_colors.get("hair_highlight")
+        if kind == "hair" and bm and isinstance(highlight, (list, tuple)) and len(highlight) >= 3:
+            bw = nodes.new("ShaderNodeRGBToBW")
+            links.new(bm.outputs["Color"], bw.inputs["Color"])
+            ramp = nodes.new("ShaderNodeMapRange")
+            ramp.inputs["From Min"].default_value = 0.58
+            ramp.inputs["From Max"].default_value = 0.92
+            ramp.inputs["To Min"].default_value = 0.0
+            ramp.inputs["To Max"].default_value = 1.0
+            ramp.clamp = True
+            links.new(bw.outputs["Val"], ramp.inputs["Value"])
+            base_color_output = tint_layer(base_color_output, ramp.outputs["Result"],
+                                           tuple(highlight[:3]), 0.28, "Hair highlight preset")
         links.new(base_color_output, bsdf.inputs["Base Color"])
 
     nm = image_node(nodes, png_maps.get("normal"), "BG3 NM - Normal", True, (-800, 40))
