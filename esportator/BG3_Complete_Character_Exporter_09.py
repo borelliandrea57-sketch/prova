@@ -486,6 +486,7 @@ def create_material(name, kind, png_maps):
     mat = bpy.data.materials.new(name)
     mat.use_nodes = True
     fallback = png_maps.get("fallback_color")
+    appearance_colors = png_maps.get("appearance_colors", {}) or {}
     if fallback and len(fallback) >= 3:
         mat.diffuse_color = (float(fallback[0]), float(fallback[1]), float(fallback[2]), 1.0)
     else:
