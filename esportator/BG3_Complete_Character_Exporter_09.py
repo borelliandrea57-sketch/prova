@@ -119,6 +119,75 @@ def body_catalog_as_dict(summary, core):
     return out
 
 
+def walk_resource_tree(tree):
+    if not isinstance(tree, dict):
+        return
+    yield tree
+    for child in tree.get("children", []):
+        yield from walk_resource_tree(child)
+
+
+def parse_vector_value(value):
+    if value is None:
+        return None
+    try:
+        values = [float(x) for x in re.findall(r"[-+]?(?:\\d+\\.?\\d*|\\.\\d+)(?:[eE][-+]?\\d+)?", str(value))]
+        return values[:3] if len(values) >= 3 else None
+    except Exception:
+        return None
+
+
+def extract_material_preset_parameters(resources):
+    parameters = {}
+    for resource in resources or []:
+        for node in walk_resource_tree(resource.get("tree", {})):
+            attrs = node.get("attributes", {})
+            name = attrs.get("ParameterName") or attrs.get("Parameter") or ""
+            value = parse_vector_value(attrs.get("Value"))
+            if name and value:
+                parameters[str(name)] = value
+    return parameters
+
+
+def first_color_parameter(parameters, names):
+    lowered = {str(k).casefold(): v for k, v in parameters.items()}
+    for name in names:
+        value = lowered.get(name.casefold())
+        if value and len(value) >= 3:
+            return [max(0.0, min(1.0, float(x))) for x in value[:3]]
+    return None
+
+
+def appearance_colors_for_component(component_index, resource_data):
+    preset_map = resource_data.get("appearance_preset_matches", {})
+    refs = preset_map.get(str(component_index), [])
+    grouped = collections.defaultdict(dict)
+    for ref in refs:
+        group_name = str(ref.get("group_name", "")).casefold()
+        params = extract_material_preset_parameters(ref.get("resources", []))
+        if not params:
+            continue
+        if "hair" in group_name or "beard" in group_name:
+            grouped["hair"].update(params)
+        elif "skin" in group_name:
+            grouped["skin"].update(params)
+        elif "eye" in group_name:
+            grouped["eyes"].update(params)
+        elif "horn" in group_name:
+            grouped["horns"].update(params)
+
+    colors = {}
+    colors["skin"] = first_color_parameter(grouped["skin"], ("Skin_Color", "SkinColor", "Color_01"))
+    colors["hair"] = first_color_parameter(grouped["hair"], ("Hair_Color", "HairColor", "Color_01"))
+    colors["hair_highlight"] = first_color_parameter(grouped["hair"], ("Highlight_Color", "Hair_Highlight_Color"))
+    colors["hair_grey"] = first_color_parameter(grouped["hair"], ("Hair_Graying_Color", "Hair_Gray_Color"))
+    colors["beard"] = first_color_parameter(grouped["hair"], ("Beard_Color",))
+    colors["eyes"] = first_color_parameter(grouped["eyes"], ("Eye_Color", "Eyes_Color", "Color_01"))
+    colors["horns"] = first_color_parameter(grouped["horns"], ("Horn_Color", "Color_01"))
+    colors["horns_tip"] = first_color_parameter(grouped["horns"], ("Horn_Tip_Color", "HornTip_Color", "Color_02"))
+    return colors
+
+
 def character_model_plan(core, manifest, resource_data):
     resource_matches = resource_data.get("resource_matches", {})
     body_catalog = body_catalog_as_dict(resource_data.get("body_catalog_summary", {}), core)
@@ -126,6 +195,7 @@ def character_model_plan(core, manifest, resource_data):
     all_paths = []
     for comp in manifest:
         visuals = comp.get("matched_visuals", [])
+        appearance_colors = appearance_colors_for_component(comp.get("component_index"), resource_data)
         # Adapt the manifest to the body resolver used by 0.7.2.
         comp_for_body = {"matched_visual_definitions": [
             {"definition": {"attributes": v.get("definition", {})}} for v in visuals
@@ -162,7 +232,14 @@ def character_model_plan(core, manifest, resource_data):
                     "bone_name": bone_name,
                     "kind": kind,
                     "resource_bank": rm.get("bank", ""),
+                    "appearance_colors": appearance_colors,
                 })
+                if kind == "hair" and appearance_colors.get("hair"):
+                    instances[-1]["color_override"] = appearance_colors["hair"]
+                elif kind == "horn" and appearance_colors.get("horns"):
+                    instances[-1]["color_override"] = appearance_colors["horns"]
+                elif kind == "skin" and appearance_colors.get("skin"):
+                    instances[-1]["color_override"] = appearance_colors["skin"]
         # Add the complete NakedBody mesh resolved from the resource-bank catalog.
         body_src = top["source_file"]
         instances.append({
@@ -174,7 +251,10 @@ def character_model_plan(core, manifest, resource_data):
             "resource_bank": top.get("bank", ""),
             "is_base_body": True,
             "body_resolution": top,
+            "appearance_colors": appearance_colors,
         })
+        if appearance_colors.get("skin"):
+            instances[-1]["color_override"] = appearance_colors["skin"]
 
         # Keep duplicate piercing instances if they use different attachment bones.
         unique = {}
@@ -206,6 +286,7 @@ def character_model_plan(core, manifest, resource_data):
             "head_source": head,
             "body_source": body_src,
             "body_resolution": top,
+            "appearance_colors": appearance_colors,
             "models": instances,
         })
     # Preserve order but deduplicate extraction paths.
@@ -290,7 +371,7 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
     for group in model_records:
         for model in group["models"]:
             tex_base, maps = model.get("texture_set_base"), model.get("texture_maps", {})
-            tint = tuple(group_skin_tints.get(model["kind"], (0.62, 0.62, 0.62)))
+            tint = tuple(model.get("color_override") or group_skin_tints.get(model["kind"], (0.62, 0.62, 0.62)))
             if not maps:
                 model["png_maps"] = {"fallback_color": list(tint), "texture_set": tex_base or ""}
                 continue
@@ -298,7 +379,11 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
             if key in cache:
                 model["png_maps"] = cache[key]
                 continue
-            out = {"fallback_color": list(tint), "texture_set": tex_base or ""}
+            out = {
+                "fallback_color": list(tint),
+                "texture_set": tex_base or "",
+                "appearance_colors": model.get("appearance_colors", {}),
+            }
             # Base map: BG3 BM is frequently a grayscale mask, so tint it for a usable PBR albedo.
             if maps.get("bm"):
                 src = maps["bm"]
@@ -511,6 +596,11 @@ def create_material(name, kind, png_maps):
         sep.location = (-500, -300)
         links.new(blue_out, bsdf.inputs["Metallic"])
         links.new(green_out, bsdf.inputs["Roughness"])
+    appearance_colors = png_maps.get("appearance_colors", {}) or {}
+    for key in ("eyes", "beard", "hair_highlight", "hair_grey", "horns_tip"):
+        value = appearance_colors.get(key)
+        if isinstance(value, (list, tuple)) and len(value) >= 3:
+            mat["BG3_" + key] = [float(value[0]), float(value[1]), float(value[2])]
     mat["BG3_kind"] = kind
     mat["BG3_texture_set"] = png_maps.get("texture_set", "")
     return mat
@@ -566,9 +656,11 @@ def assign_mesh_material(obj, main_mat, model_name):
     elif "fang" in n or "teeth" in n:
         special = special_material("BG3_Teeth", (0.78, 0.70, 0.53), 0.32)
     elif "eyes_mesh" in n or re.search(r"_eyes($|_)", n):
-        special = special_material("BG3_Eyes", (0.16, 0.075, 0.035), 0.24)
+        eye_color = main_mat.get("BG3_eyes", (0.16, 0.075, 0.035))
+        special = special_material("BG3_Eyes", tuple(eye_color), 0.24)
     elif "eyelash" in n or "eyeshadow" in n:
-        special = special_material("BG3_Eyelashes", (0.045, 0.018, 0.014), 0.65)
+        lash_color = main_mat.get("BG3_beard", (0.045, 0.018, 0.014))
+        special = special_material("BG3_Eyelashes", tuple(lash_color), 0.65)
 
     slots = obj.data.materials
     replaced = []
