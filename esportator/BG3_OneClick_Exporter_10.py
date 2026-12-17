@@ -487,6 +487,13 @@ def main():
             if total_matched == 0:
                 raise RuntimeError("Non sono riuscito ad associare le scelte estetiche del salvataggio al catalogo interno.")
 
+            # Rebuild preset references after the optional binary fallback too.
+            preset_refs_by_component = {
+                str(index): collect_material_preset_refs(component.get("tree"))
+                for index, component in enumerate(components, 1)
+            }
+            report["appearance_material_presets_found"] = sum(len(v) for v in preset_refs_by_component.values())
+
             target_visual_ids = set()
             for comp in component_matches:
                 for item in comp.get("matched_visual_definitions", []):
