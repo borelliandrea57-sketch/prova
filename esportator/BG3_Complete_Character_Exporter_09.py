@@ -426,27 +426,69 @@ def special_material(name, color, roughness, metallic=0.0):
     return mat
 
 
+def material_has_basecolor_image(mat):
+    """Return True only when an image texture actually feeds a Principled Base Color."""
+    if mat is None or not getattr(mat, "use_nodes", False) or mat.node_tree is None:
+        return False
+
+    nodes = mat.node_tree.nodes
+    links = mat.node_tree.links
+    principled_nodes = [n for n in nodes if n.type == "BSDF_PRINCIPLED"]
+    for principled in principled_nodes:
+        socket = principled.inputs.get("Base Color")
+        if socket is None:
+            continue
+        pending = [link.from_node for link in links if link.to_node == principled and link.to_socket == socket]
+        visited = set()
+        while pending:
+            node = pending.pop()
+            if node in visited:
+                continue
+            visited.add(node)
+            if node.type == "TEX_IMAGE" and getattr(node, "image", None) is not None:
+                return True
+            for input_socket in node.inputs:
+                pending.extend(link.from_node for link in links if link.to_node == node and link.to_socket == input_socket)
+    return False
+
+
 def assign_mesh_material(obj, main_mat, model_name):
-    # Divine/GLB may already provide the original BG3 material, including
-    # image nodes and per-face material indices. Never destroy those slots:
-    # doing so flattened every mesh to one generic material and discarded
-    # the material assignments imported from the GR2.
-    existing = [m for m in obj.data.materials if m is not None]
-    if existing:
-        return
+    # GR2 conversions often create placeholder materials named Dummy. Those
+    # placeholders can have a green/white diffuse color but no usable albedo.
+    # Keep genuine imported image-textured materials, but replace placeholders
+    # with the per-model PBR material built from the extracted BG3 DDS maps.
+    if obj.type != "MESH":
+        return []
 
     n = obj.name.casefold()
+    special = None
     if "mouth_interior" in n or "tongue" in n:
-        mat = special_material("BG3_Mouth_Interior", (0.22, 0.035, 0.045), 0.48)
+        special = special_material("BG3_Mouth_Interior", (0.22, 0.035, 0.045), 0.48)
     elif "fang" in n or "teeth" in n:
-        mat = special_material("BG3_Teeth", (0.78, 0.70, 0.53), 0.32)
+        special = special_material("BG3_Teeth", (0.78, 0.70, 0.53), 0.32)
     elif "eyes_mesh" in n or re.search(r"_eyes($|_)", n):
-        mat = special_material("BG3_Eyes", (0.16, 0.075, 0.035), 0.24)
+        special = special_material("BG3_Eyes", (0.16, 0.075, 0.035), 0.24)
     elif "eyelash" in n or "eyeshadow" in n:
-        mat = special_material("BG3_Eyelashes", (0.045, 0.018, 0.014), 0.65)
-    else:
-        mat = main_mat
-    obj.data.materials.append(mat)
+        special = special_material("BG3_Eyelashes", (0.045, 0.018, 0.014), 0.65)
+
+    slots = obj.data.materials
+    replaced = []
+    if len(slots) == 0:
+        slots.append(special or main_mat)
+        return replaced
+
+    for index in range(len(slots)):
+        previous = slots[index]
+        # Special facial meshes should retain their dedicated matte material.
+        if special is not None:
+            slots[index] = special
+        elif not material_has_basecolor_image(previous):
+            if previous is not None:
+                replaced.append(previous.name)
+            slots[index] = main_mat
+
+    # Material slot count and polygon material_index values are preserved.
+    return sorted(set(replaced))
 
 
 def attach_to_bone(objects, bone_name):
