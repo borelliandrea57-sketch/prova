@@ -52,6 +52,24 @@ def aliases_for_model(core, model_path):
     # Some shared hair/face assets are named without the race prefix.
     if stem.startswith("elf_m_nkd_"):
         aliases.add(stem.replace("elf_m_nkd_", "hum_m_nkd_", 1))
+
+    # Hair GR2 files and their DDS sets do not always use the same word order.
+    # Example: HAIR_HUM_F_Gnome_* can use HUM_F_HAIR_Gnome_* texture names.
+    hair_prefixes = (
+        ("hair_hum_f_", ("hum_f_hair_", "hum_f_")),
+        ("hair_hum_m_", ("hum_m_hair_", "hum_m_")),
+        ("hair_tif_f_", ("tif_f_hair_", "tif_hair_", "tif_f_")),
+        ("hair_tif_m_", ("tif_m_hair_", "tif_hair_", "tif_m_")),
+        ("hair_elf_f_", ("elf_f_hair_", "elf_hair_", "elf_f_")),
+        ("hair_elf_m_", ("elf_m_hair_", "elf_hair_", "elf_m_")),
+        ("hair_dro_f_", ("dro_f_hair_", "dro_hair_", "dro_f_")),
+        ("hair_dro_m_", ("dro_m_hair_", "dro_hair_", "dro_m_")),
+    )
+    for source_prefix, target_prefixes in hair_prefixes:
+        if stem.startswith(source_prefix):
+            suffix = stem[len(source_prefix):]
+            for target_prefix in target_prefixes:
+                aliases.add(target_prefix + suffix)
     return sorted(aliases, key=len, reverse=True)
 
 
@@ -315,6 +333,17 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
                 b.save(ao, format="PNG", compress_level=1)
                 out["metalrough"] = str(dest)
                 out["ao"] = str(ao)
+            # Skin detail maps are not ordinary albedo maps. Keep their RGBA
+            # channels intact so Blender can reconstruct pores, brows, lips,
+            # freckles, pigmentation and other face/body details.
+            for suffix in ("clea", "hmvy", "msk"):
+                src = maps.get(suffix)
+                if src:
+                    im = Image.open(src).convert("RGBA")
+                    dest = png_dir / (safe_name(pathlib.Path(src).stem) + f"_{suffix}.png")
+                    im.save(dest, format="PNG", compress_level=1)
+                    out[suffix] = str(dest)
+
             model["png_maps"] = out
             cache[key] = out
 
@@ -390,14 +419,84 @@ def create_material(name, kind, png_maps):
     else:
         bsdf.inputs["Roughness"].default_value = 0.62
 
-    bm = image_node(nodes, png_maps.get("basecolor"), "BG3 BM - Base Color", False, (-800, 360))
-    if bm: links.new(bm.outputs["Color"], bsdf.inputs["Base Color"])
+    bm = image_node(nodes, png_maps.get("basecolor"), "BG3 BM - Base Color", False, (-1100, 420))
+    base_color_output = bm.outputs["Color"] if bm else None
+
+    # Load the face/body-specific maps. BG3 stores many details outside BM:
+    # CLEA = pores/brows/lips/AO; HMVY = skin tint/freckles/veins; MSK = pigmentation.
+    clea = image_node(nodes, png_maps.get("clea"), "BG3 CLEA - Face Details", True, (-1100, 80))
+    hmvy = image_node(nodes, png_maps.get("hmvy"), "BG3 HMVY - Skin Pigments", True, (-1100, -180))
+    msk = image_node(nodes, png_maps.get("msk"), "BG3 MSK - Skin Masks", True, (-1100, -440))
+
+    def channel(image_tex, channel_name):
+        if image_tex is None:
+            return None
+        separate = nodes.new("ShaderNodeSeparateColor")
+        separate.mode = "RGB"
+        links.new(image_tex.outputs["Color"], separate.inputs["Color"])
+        return separate.outputs[channel_name]
+
+    def tint_layer(source_socket, mask_socket, color, strength, label):
+        if source_socket is None or mask_socket is None:
+            return source_socket
+        scaled = nodes.new("ShaderNodeMath")
+        scaled.operation = "MULTIPLY"
+        scaled.inputs[1].default_value = strength
+        scaled.label = label + " strength"
+        links.new(mask_socket, scaled.inputs[0])
+        mix = nodes.new("ShaderNodeMixRGB")
+        mix.blend_type = "MIX"
+        mix.label = label
+        links.new(scaled.outputs[0], mix.inputs["Fac"])
+        links.new(source_socket, mix.inputs["Color1"])
+        mix.inputs["Color2"].default_value = (*color, 1.0)
+        return mix.outputs["Color"]
+
+    # Approximate the proprietary BG3 skin shader with the documented channels.
+    # The original game applies these procedurally; low blend strengths avoid
+    # turning the masks into painted-on blocks in a standard glTF viewer.
+    if kind in {"skin", "standard"} and base_color_output is not None:
+        if hmvy:
+            base_color_output = tint_layer(base_color_output, channel(hmvy, "Red"),
+                                           (0.48, 0.16, 0.12), 0.10, "HMVY hemoglobin")
+            base_color_output = tint_layer(base_color_output, channel(hmvy, "Green"),
+                                           (0.24, 0.12, 0.08), 0.10, "HMVY melanin/freckles")
+            base_color_output = tint_layer(base_color_output, channel(hmvy, "Blue"),
+                                           (0.28, 0.34, 0.42), 0.045, "HMVY veins")
+        if clea:
+            base_color_output = tint_layer(base_color_output, channel(clea, "Green"),
+                                           (0.12, 0.055, 0.035), 0.65, "CLEA eyebrows")
+            base_color_output = tint_layer(base_color_output, channel(clea, "Blue"),
+                                           (0.42, 0.12, 0.13), 0.48, "CLEA lips")
+        if msk:
+            base_color_output = tint_layer(base_color_output, channel(msk, "Blue"),
+                                           (0.30, 0.11, 0.12), 0.18, "MSK tear/lip lines")
+
+    if base_color_output is not None:
+        links.new(base_color_output, bsdf.inputs["Base Color"])
+
     nm = image_node(nodes, png_maps.get("normal"), "BG3 NM - Normal", True, (-800, 40))
+    normal_output = None
     if nm:
         normal = nodes.new("ShaderNodeNormalMap"); normal.location = (-250, 20)
         normal.inputs["Strength"].default_value = 0.85
         links.new(nm.outputs["Color"], normal.inputs["Color"])
-        links.new(normal.outputs["Normal"], bsdf.inputs["Normal"])
+        normal_output = normal.outputs["Normal"]
+
+    # CLEA red contains pores/cavities; layer it over the normal map as subtle relief.
+    if clea:
+        clea_red = channel(clea, "Red")
+        bump = nodes.new("ShaderNodeBump")
+        bump.location = (-80, -40)
+        bump.inputs["Strength"].default_value = 0.12
+        bump.inputs["Distance"].default_value = 0.012
+        if normal_output is not None:
+            links.new(normal_output, bump.inputs["Normal"])
+        links.new(clea_red, bump.inputs["Height"])
+        normal_output = bump.outputs["Normal"]
+    if normal_output is not None:
+        links.new(normal_output, bsdf.inputs["Normal"])
+
     mr = image_node(nodes, png_maps.get("metalrough"), "BG3 PM - Metallic Roughness", True, (-800, -300))
     if mr:
         try:
@@ -477,17 +576,19 @@ def assign_mesh_material(obj, main_mat, model_name):
         slots.append(special or main_mat)
         return replaced
 
+    # The imported GR2 materials may contain only a white/neutral placeholder
+    # image. They are not a reliable substitute for the extracted BG3 texture
+    # sets and, in particular, can erase the selected hair/horn/skin colours.
+    # Replace each slot with the material reconstructed for this exact model.
+    # Keep the slot count and polygon indices intact; special facial meshes
+    # continue to use their dedicated materials.
+    replacement = special or main_mat
     for index in range(len(slots)):
         previous = slots[index]
-        # Special facial meshes should retain their dedicated matte material.
-        if special is not None:
-            slots[index] = special
-        elif not material_has_basecolor_image(previous):
-            if previous is not None:
-                replaced.append(previous.name)
-            slots[index] = main_mat
+        if previous is not None and previous.name != replacement.name:
+            replaced.append(previous.name)
+        slots[index] = replacement
 
-    # Material slot count and polygon material_index values are preserved.
     return sorted(set(replaced))
 
 
