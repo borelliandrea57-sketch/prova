@@ -182,6 +182,7 @@ def appearance_colors_for_component(component_index, resource_data):
     colors["hair_highlight"] = first_color_parameter(grouped["hair"], ("Highlight_Color", "Hair_Highlight_Color"))
     colors["hair_grey"] = first_color_parameter(grouped["hair"], ("Hair_Graying_Color", "Hair_Gray_Color"))
     colors["beard"] = first_color_parameter(grouped["hair"], ("Beard_Color",))
+    colors["eyelashes"] = first_color_parameter(grouped["hair"], ("Eyelashes_Color", "Eyelash_Color"))
     colors["eyes"] = first_color_parameter(grouped["eyes"], ("Eye_Color", "Eyes_Color", "Color_01"))
     colors["horns"] = first_color_parameter(grouped["horns"], ("Horn_Color", "Color_01"))
     colors["horns_tip"] = first_color_parameter(grouped["horns"], ("Horn_Tip_Color", "HornTip_Color", "Color_02"))
@@ -373,9 +374,18 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
             tex_base, maps = model.get("texture_set_base"), model.get("texture_maps", {})
             tint = tuple(model.get("color_override") or group_skin_tints.get(model["kind"], (0.62, 0.62, 0.62)))
             if not maps:
-                model["png_maps"] = {"fallback_color": list(tint), "texture_set": tex_base or ""}
+                model["png_maps"] = {
+                    "fallback_color": list(tint),
+                    "texture_set": tex_base or "",
+                    "appearance_colors": model.get("appearance_colors", {}),
+                }
                 continue
-            key = (tuple(sorted(maps.items())), model["kind"], tint)
+            appearance_colors = model.get("appearance_colors", {}) or {}
+            appearance_key = tuple(sorted(
+                (k, tuple(v) if isinstance(v, (list, tuple)) else v)
+                for k, v in appearance_colors.items()
+            ))
+            key = (tuple(sorted(maps.items())), model["kind"], tint, appearance_key)
             if key in cache:
                 model["png_maps"] = cache[key]
                 continue
@@ -597,7 +607,7 @@ def create_material(name, kind, png_maps):
         links.new(blue_out, bsdf.inputs["Metallic"])
         links.new(green_out, bsdf.inputs["Roughness"])
     appearance_colors = png_maps.get("appearance_colors", {}) or {}
-    for key in ("eyes", "beard", "hair_highlight", "hair_grey", "horns_tip"):
+    for key in ("eyes", "beard", "eyelashes", "hair_highlight", "hair_grey", "horns_tip"):
         value = appearance_colors.get(key)
         if isinstance(value, (list, tuple)) and len(value) >= 3:
             mat["BG3_" + key] = [float(value[0]), float(value[1]), float(value[2])]
@@ -659,8 +669,11 @@ def assign_mesh_material(obj, main_mat, model_name):
         eye_color = main_mat.get("BG3_eyes", (0.16, 0.075, 0.035))
         special = special_material("BG3_Eyes", tuple(eye_color), 0.24)
     elif "eyelash" in n or "eyeshadow" in n:
-        lash_color = main_mat.get("BG3_beard", (0.045, 0.018, 0.014))
+        lash_color = main_mat.get("BG3_eyelashes", main_mat.get("BG3_beard", (0.045, 0.018, 0.014)))
         special = special_material("BG3_Eyelashes", tuple(lash_color), 0.65)
+    elif "horn" in n and "tip" in n:
+        tip_color = main_mat.get("BG3_horns_tip", (0.52, 0.38, 0.30))
+        special = special_material("BG3_Horn_Tip", tuple(tip_color), 0.58)
 
     slots = obj.data.materials
     replaced = []
