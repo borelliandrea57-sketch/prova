@@ -439,6 +439,35 @@ def main():
 
             save_extracted, save_lsx_dir, save_lsx_files = core.extract_and_convert_save(divine, save_file, work, log_lines)
             components, all_save_guids, save_errors, save_info = core.read_save_components(save_lsx_files, save_extracted)
+
+            # MaterialPresetResource references carry the player's chosen skin,
+            # hair, eye and other appearance colours. The previous pipeline
+            # resolved only VisualResource meshes and silently discarded these.
+            def collect_material_preset_refs(tree):
+                refs = []
+                def walk(node):
+                    if not isinstance(node, dict):
+                        return
+                    attrs = node.get("attributes", {})
+                    preset_id = attrs.get("MaterialPresetResource", "")
+                    if preset_id:
+                        group_name = attrs.get("GroupName") or attrs.get("MapKey") or ""
+                        preset_id = core.clean_uuid(preset_id)
+                        if len(preset_id) == 32 and preset_id != core.clean_uuid(core.ZERO_UUID):
+                            refs.append({"group_name": group_name, "guid": preset_id})
+                    for child in node.get("children", []):
+                        walk(child)
+                walk(tree)
+                unique = {}
+                for ref in refs:
+                    unique[(ref["group_name"].casefold(), ref["guid"])] = ref
+                return list(unique.values())
+
+            preset_refs_by_component = {
+                str(index): collect_material_preset_refs(component.get("tree"))
+                for index, component in enumerate(components, 1)
+            }
+            report["appearance_material_presets_found"] = sum(len(v) for v in preset_refs_by_component.values())
             report["save_info"] = save_info
             report["save_lsf_count"] = len(list(save_extracted.rglob("*.lsf")))
             report["save_lsx_count"] = len(save_lsx_files)
@@ -464,19 +493,37 @@ def main():
                     vr = core.clean_uuid(item.get("definition", {}).get("attributes", {}).get("VisualResource", ""))
                     if len(vr) == 32 and vr != core.clean_uuid(core.ZERO_UUID):
                         target_visual_ids.add(vr)
+            target_material_preset_ids = {
+                ref["guid"]
+                for refs in preset_refs_by_component.values()
+                for ref in refs
+            }
+            target_resource_ids = target_visual_ids | target_material_preset_ids
             report["visual_resources_to_resolve"] = len(target_visual_ids)
+            report["material_preset_resources_to_resolve"] = len(target_material_preset_ids)
 
-            say("\n[4/7] Collegamento delle definizioni ai modelli del gioco e delle mod...")
+            say("\n[4/7] Collegamento delle definizioni, dei colori e dei modelli...")
             resource_matches, body_catalog, bank_errors, bank_total = core.convert_and_resolve_banks(
-                divine, definitions_zip, work, target_visual_ids, log_lines
+                divine, definitions_zip, work, target_resource_ids, log_lines
             )
             report["resource_banks_scanned"] = bank_total
-            report["visual_resources_resolved"] = len(resource_matches)
+            report["visual_resources_resolved"] = sum(1 for x in target_visual_ids if resource_matches.get(x))
+            report["material_preset_resources_resolved"] = sum(1 for x in target_material_preset_ids if resource_matches.get(x))
             report["resource_bank_errors"] = len(bank_errors)
             component_plan, model_paths = core.build_model_plan(component_matches, resource_matches, body_catalog)
+            appearance_preset_matches = {}
+            for component_index, refs in preset_refs_by_component.items():
+                appearance_preset_matches[component_index] = [
+                    {
+                        **ref,
+                        "resources": resource_matches.get(ref["guid"], []),
+                    }
+                    for ref in refs
+                ]
             resource_data = {
                 "resource_matches": resource_matches,
                 "body_catalog_summary": {k: list(v.values()) for k, v in body_catalog.items()},
+                "appearance_preset_matches": appearance_preset_matches,
             }
             groups, all_model_paths = legacy.character_model_plan(core, component_plan, resource_data)
             if not groups:
