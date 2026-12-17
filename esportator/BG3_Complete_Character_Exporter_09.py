@@ -204,7 +204,10 @@ def appearance_colors_for_component(component_index, resource_data):
     colors["beard"] = first_color_parameter(grouped["hair"], ("Beard_Color",))
     colors["eyelashes"] = first_color_parameter(grouped["hair"], ("Eyelashes_Color", "Eyelash_Color"))
     colors["eyes"] = first_color_parameter(grouped["eyes"], ("Eye_Color", "Eyes_Color", "Color_01"))
-    colors["horns"] = first_color_parameter(grouped["horns"], ("Horn_Color", "Color_01"))
+    colors["horns"] = (
+        first_color_parameter(grouped["horns"], ("Horn_Color", "Color_01"))
+        or first_color_parameter(grouped["skin"], ("NonSkinColor",))
+    )
     colors["horns_tip"] = first_color_parameter(grouped["horns"], ("Horn_Tip_Color", "HornTip_Color", "Color_02"))
     return colors
 
