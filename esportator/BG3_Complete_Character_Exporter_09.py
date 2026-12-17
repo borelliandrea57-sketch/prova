@@ -8,7 +8,7 @@ import collections, hashlib, importlib.util, json, os, pathlib, re, shutil, stru
 from tkinter import Tk, filedialog, messagebox
 
 VERSION = "0.9.0"
-MAP_SUFFIXES = {"bm", "nm", "pm", "msk", "clea", "hmvy"}
+MAP_SUFFIXES = {"bm", "nm", "normal", "pm", "msk", "clea", "hmvy"}
 HASH_PREFIX = re.compile(r"^[0-9a-f]{10}_", re.I)
 
 
@@ -138,14 +138,31 @@ def parse_vector_value(value):
 
 
 def extract_material_preset_parameters(resources):
+    """Read only active Vector3 material-preset entries, not disabled shader defaults."""
     parameters = {}
     for resource in resources or []:
-        for node in walk_resource_tree(resource.get("tree", {})):
+        root = resource.get("tree", {})
+        pending = [root]
+        while pending:
+            node = pending.pop()
+            if not isinstance(node, dict):
+                continue
+            node_id = str(node.get("id", "")).casefold()
             attrs = node.get("attributes", {})
-            name = attrs.get("ParameterName") or attrs.get("Parameter") or ""
-            value = parse_vector_value(attrs.get("Value"))
-            if name and value:
-                parameters[str(name)] = value
+
+            # A MaterialPresetResource can also contain nested per-material
+            # overrides. Those are not the character-creation colour swatches.
+            if node_id in {"materials", "materialoverrides", "realmaterialoverrides"}:
+                continue
+
+            if node_id == "vector3parameters":
+                enabled = str(attrs.get("Enabled", "")).casefold()
+                name = attrs.get("Parameter") or attrs.get("ParameterName") or ""
+                value = parse_vector_value(attrs.get("Value") or attrs.get("BaseValue"))
+                if enabled in {"true", "1"} and name and value:
+                    parameters[str(name)] = value
+
+            pending.extend(reversed(node.get("children", [])))
     return parameters
 
 
@@ -178,6 +195,9 @@ def appearance_colors_for_component(component_index, resource_data):
 
     colors = {}
     colors["skin"] = first_color_parameter(grouped["skin"], ("Skin_Color", "SkinColor", "Color_01"))
+    # Skin presets also define the colour used by non-skin regions such as
+    # horns and nails through the NonSkinColor vector.
+    colors["horns"] = first_color_parameter(grouped["skin"], ("NonSkinColor",)) or colors.get("horns")
     colors["hair"] = first_color_parameter(grouped["hair"], ("Hair_Color", "HairColor", "Color_01"))
     colors["hair_highlight"] = first_color_parameter(grouped["hair"], ("Highlight_Color", "Hair_Highlight_Color"))
     colors["hair_grey"] = first_color_parameter(grouped["hair"], ("Hair_Graying_Color", "Hair_Gray_Color"))
@@ -415,10 +435,11 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
                 im.save(dest, format="PNG", compress_level=1)
                 out["basecolor"] = str(dest)
             # BG3 normal: X is packed in alpha, Y/Z in G/B.
-            if maps.get("nm"):
-                im = Image.open(maps["nm"]).convert("RGBA")
+            normal_src = maps.get("nm") or maps.get("normal")
+            if normal_src:
+                im = Image.open(normal_src).convert("RGBA")
                 r, g, b, a = im.split()
-                dest = png_dir / (safe_name(pathlib.Path(maps["nm"]).stem) + "_normal.png")
+                dest = png_dir / (safe_name(pathlib.Path(normal_src).stem) + "_normal.png")
                 Image.merge("RGB", (a, g, b)).save(dest, format="PNG", compress_level=1)
                 out["normal"] = str(dest)
             # BG3 PM: R=metallic, G=roughness, B=AO. glTF uses B=metallic, G=roughness.
