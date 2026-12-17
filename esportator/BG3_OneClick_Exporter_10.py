@@ -537,8 +537,17 @@ def main():
                 raise RuntimeError("Non ho trovato gruppi di personaggi da esportare.")
             report["characters_detected"] = len(groups)
             report["model_paths_requested"] = len(all_model_paths)
+            report["appearance_colors_extracted"] = {
+                group["name"]: {
+                    key: value for key, value in (group.get("appearance_colors") or {}).items()
+                    if isinstance(value, (list, tuple)) and len(value) >= 3
+                }
+                for group in groups
+            }
             for group in groups:
+                colors_found = [k for k, v in (group.get("appearance_colors") or {}).items() if v]
                 say(f"  {group['name']}: {len(group['models'])} componenti; corpo {pathlib.PurePosixPath(group['body_source']).name}")
+                say("    Colori preset recuperati: " + (", ".join(colors_found) if colors_found else "nessuno: uso tinte di ripiego"))
 
             say("\n[5/7] Estrazione automatica di modelli e texture dai PAK...")
             texture_aliases = set()
@@ -675,6 +684,15 @@ def main():
                     "glb_bytes": dest_glb.stat().st_size,
                     "glb_stats": stats,
                     "texture_sets": sorted({m.get("texture_set_base") for m in group["models"] if m.get("texture_set_base")}),
+                    "texture_maps_by_model": [
+                        {
+                            "model": m.get("name"),
+                            "texture_set": m.get("texture_set_base"),
+                            "maps_found": sorted((m.get("texture_maps") or {}).keys()),
+                        }
+                        for m in group["models"]
+                    ],
+                    "appearance_colors": group.get("appearance_colors", {}),
                     "warnings": item_report.get("warnings", []),
                 })
 
