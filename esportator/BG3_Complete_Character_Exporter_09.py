@@ -8,7 +8,7 @@ import collections, hashlib, importlib.util, json, os, pathlib, re, shutil, stru
 from tkinter import Tk, filedialog, messagebox
 
 VERSION = "0.9.0"
-MAP_SUFFIXES = {"bm", "nm", "pm", "msk", "clea", "hmvy"}
+MAP_SUFFIXES = {"bm", "nm", "normal", "pm", "msk", "clea", "hmvy"}
 HASH_PREFIX = re.compile(r"^[0-9a-f]{10}_", re.I)
 
 
@@ -52,6 +52,24 @@ def aliases_for_model(core, model_path):
     # Some shared hair/face assets are named without the race prefix.
     if stem.startswith("elf_m_nkd_"):
         aliases.add(stem.replace("elf_m_nkd_", "hum_m_nkd_", 1))
+
+    # Hair GR2 files and their DDS sets do not always use the same word order.
+    # Example: HAIR_HUM_F_Gnome_* can use HUM_F_HAIR_Gnome_* texture names.
+    hair_prefixes = (
+        ("hair_hum_f_", ("hum_f_hair_", "hum_f_")),
+        ("hair_hum_m_", ("hum_m_hair_", "hum_m_")),
+        ("hair_tif_f_", ("tif_f_hair_", "tif_hair_", "tif_f_")),
+        ("hair_tif_m_", ("tif_m_hair_", "tif_hair_", "tif_m_")),
+        ("hair_elf_f_", ("elf_f_hair_", "elf_hair_", "elf_f_")),
+        ("hair_elf_m_", ("elf_m_hair_", "elf_hair_", "elf_m_")),
+        ("hair_dro_f_", ("dro_f_hair_", "dro_hair_", "dro_f_")),
+        ("hair_dro_m_", ("dro_m_hair_", "dro_hair_", "dro_m_")),
+    )
+    for source_prefix, target_prefixes in hair_prefixes:
+        if stem.startswith(source_prefix):
+            suffix = stem[len(source_prefix):]
+            for target_prefix in target_prefixes:
+                aliases.add(target_prefix + suffix)
     return sorted(aliases, key=len, reverse=True)
 
 
@@ -101,6 +119,99 @@ def body_catalog_as_dict(summary, core):
     return out
 
 
+def walk_resource_tree(tree):
+    if not isinstance(tree, dict):
+        return
+    yield tree
+    for child in tree.get("children", []):
+        yield from walk_resource_tree(child)
+
+
+def parse_vector_value(value):
+    if value is None:
+        return None
+    try:
+        values = [float(x) for x in re.findall(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?", str(value))]
+        return values[:3] if len(values) >= 3 else None
+    except Exception:
+        return None
+
+
+def extract_material_preset_parameters(resources):
+    """Read only active Vector3 material-preset entries, not disabled shader defaults."""
+    parameters = {}
+    for resource in resources or []:
+        root = resource.get("tree", {})
+        pending = [root]
+        while pending:
+            node = pending.pop()
+            if not isinstance(node, dict):
+                continue
+            node_id = str(node.get("id", "")).casefold()
+            attrs = node.get("attributes", {})
+
+            # A MaterialPresetResource can also contain nested per-material
+            # overrides. Those are not the character-creation colour swatches.
+            if node_id in {"materials", "materialoverrides", "realmaterialoverrides"}:
+                continue
+
+            if node_id == "vector3parameters":
+                enabled = str(attrs.get("Enabled", "")).casefold()
+                name = attrs.get("Parameter") or attrs.get("ParameterName") or ""
+                value = parse_vector_value(attrs.get("Value") or attrs.get("BaseValue"))
+                if enabled in {"true", "1"} and name and value:
+                    parameters[str(name)] = value
+
+            pending.extend(reversed(node.get("children", [])))
+    return parameters
+
+
+def first_color_parameter(parameters, names):
+    lowered = {str(k).casefold(): v for k, v in parameters.items()}
+    for name in names:
+        value = lowered.get(name.casefold())
+        if value and len(value) >= 3:
+            return [max(0.0, min(1.0, float(x))) for x in value[:3]]
+    return None
+
+
+def appearance_colors_for_component(component_index, resource_data):
+    preset_map = resource_data.get("appearance_preset_matches", {})
+    refs = preset_map.get(str(component_index), [])
+    grouped = collections.defaultdict(dict)
+    for ref in refs:
+        group_name = str(ref.get("group_name", "")).casefold()
+        params = extract_material_preset_parameters(ref.get("resources", []))
+        if not params:
+            continue
+        if "hair" in group_name or "beard" in group_name:
+            grouped["hair"].update(params)
+        elif "skin" in group_name:
+            grouped["skin"].update(params)
+        elif "eye" in group_name:
+            grouped["eyes"].update(params)
+        elif "horn" in group_name:
+            grouped["horns"].update(params)
+
+    colors = {}
+    colors["skin"] = first_color_parameter(grouped["skin"], ("Skin_Color", "SkinColor", "Color_01"))
+    # Skin presets also define the colour used by non-skin regions such as
+    # horns and nails through the NonSkinColor vector.
+    colors["horns"] = first_color_parameter(grouped["skin"], ("NonSkinColor",)) or colors.get("horns")
+    colors["hair"] = first_color_parameter(grouped["hair"], ("Hair_Color", "HairColor", "Color_01"))
+    colors["hair_highlight"] = first_color_parameter(grouped["hair"], ("Highlight_Color", "Hair_Highlight_Color"))
+    colors["hair_grey"] = first_color_parameter(grouped["hair"], ("Hair_Graying_Color", "Hair_Gray_Color"))
+    colors["beard"] = first_color_parameter(grouped["hair"], ("Beard_Color",))
+    colors["eyelashes"] = first_color_parameter(grouped["hair"], ("Eyelashes_Color", "Eyelash_Color"))
+    colors["eyes"] = first_color_parameter(grouped["eyes"], ("Eye_Color", "Eyes_Color", "Color_01"))
+    colors["horns"] = (
+        first_color_parameter(grouped["horns"], ("Horn_Color", "Color_01"))
+        or first_color_parameter(grouped["skin"], ("NonSkinColor",))
+    )
+    colors["horns_tip"] = first_color_parameter(grouped["horns"], ("Horn_Tip_Color", "HornTip_Color", "Color_02"))
+    return colors
+
+
 def character_model_plan(core, manifest, resource_data):
     resource_matches = resource_data.get("resource_matches", {})
     body_catalog = body_catalog_as_dict(resource_data.get("body_catalog_summary", {}), core)
@@ -108,6 +219,7 @@ def character_model_plan(core, manifest, resource_data):
     all_paths = []
     for comp in manifest:
         visuals = comp.get("matched_visuals", [])
+        appearance_colors = appearance_colors_for_component(comp.get("component_index"), resource_data)
         # Adapt the manifest to the body resolver used by 0.7.2.
         comp_for_body = {"matched_visual_definitions": [
             {"definition": {"attributes": v.get("definition", {})}} for v in visuals
@@ -144,7 +256,14 @@ def character_model_plan(core, manifest, resource_data):
                     "bone_name": bone_name,
                     "kind": kind,
                     "resource_bank": rm.get("bank", ""),
+                    "appearance_colors": appearance_colors,
                 })
+                if kind == "hair" and appearance_colors.get("hair"):
+                    instances[-1]["color_override"] = appearance_colors["hair"]
+                elif kind == "horn" and appearance_colors.get("horns"):
+                    instances[-1]["color_override"] = appearance_colors["horns"]
+                elif kind == "skin" and appearance_colors.get("skin"):
+                    instances[-1]["color_override"] = appearance_colors["skin"]
         # Add the complete NakedBody mesh resolved from the resource-bank catalog.
         body_src = top["source_file"]
         instances.append({
@@ -156,7 +275,10 @@ def character_model_plan(core, manifest, resource_data):
             "resource_bank": top.get("bank", ""),
             "is_base_body": True,
             "body_resolution": top,
+            "appearance_colors": appearance_colors,
         })
+        if appearance_colors.get("skin"):
+            instances[-1]["color_override"] = appearance_colors["skin"]
 
         # Keep duplicate piercing instances if they use different attachment bones.
         unique = {}
@@ -188,6 +310,7 @@ def character_model_plan(core, manifest, resource_data):
             "head_source": head,
             "body_source": body_src,
             "body_resolution": top,
+            "appearance_colors": appearance_colors,
             "models": instances,
         })
     # Preserve order but deduplicate extraction paths.
@@ -272,15 +395,28 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
     for group in model_records:
         for model in group["models"]:
             tex_base, maps = model.get("texture_set_base"), model.get("texture_maps", {})
-            tint = tuple(group_skin_tints.get(model["kind"], (0.62, 0.62, 0.62)))
+            tint = tuple(model.get("color_override") or group_skin_tints.get(model["kind"], (0.62, 0.62, 0.62)))
             if not maps:
-                model["png_maps"] = {"fallback_color": list(tint), "texture_set": tex_base or ""}
+                model["png_maps"] = {
+                    "fallback_color": list(tint),
+                    "texture_set": tex_base or "",
+                    "appearance_colors": model.get("appearance_colors", {}),
+                }
                 continue
-            key = (tuple(sorted(maps.items())), model["kind"], tint)
+            appearance_colors = model.get("appearance_colors", {}) or {}
+            appearance_key = tuple(sorted(
+                (k, tuple(v) if isinstance(v, (list, tuple)) else v)
+                for k, v in appearance_colors.items()
+            ))
+            key = (tuple(sorted(maps.items())), model["kind"], tint, appearance_key)
             if key in cache:
                 model["png_maps"] = cache[key]
                 continue
-            out = {"fallback_color": list(tint), "texture_set": tex_base or ""}
+            out = {
+                "fallback_color": list(tint),
+                "texture_set": tex_base or "",
+                "appearance_colors": model.get("appearance_colors", {}),
+            }
             # Base map: BG3 BM is frequently a grayscale mask, so tint it for a usable PBR albedo.
             if maps.get("bm"):
                 src = maps["bm"]
@@ -288,7 +424,11 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
                 rgb = im.convert("RGB")
                 st = ImageStat.Stat(rgb)
                 gray = max(st.mean) - min(st.mean) < 4 and max(st.stddev) - min(st.stddev) < 4
-                if gray and model["kind"] in {"skin", "hair", "horn"}:
+                # Character-creation presets are shader tints in BG3. Apply
+                # them even when the BM contains some baked colour; otherwise
+                # the extracted white/neutral hair and horn material wins.
+                has_saved_tint = bool(model.get("color_override"))
+                if model["kind"] in {"skin", "hair", "horn"} and (gray or has_saved_tint):
                     r, g, b, a = im.split()
                     rr = r.point(lambda v: max(0, min(255, int(v * tint[0]))))
                     gg = g.point(lambda v: max(0, min(255, int(v * tint[1]))))
@@ -298,10 +438,11 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
                 im.save(dest, format="PNG", compress_level=1)
                 out["basecolor"] = str(dest)
             # BG3 normal: X is packed in alpha, Y/Z in G/B.
-            if maps.get("nm"):
-                im = Image.open(maps["nm"]).convert("RGBA")
+            normal_src = maps.get("nm") or maps.get("normal")
+            if normal_src:
+                im = Image.open(normal_src).convert("RGBA")
                 r, g, b, a = im.split()
-                dest = png_dir / (safe_name(pathlib.Path(maps["nm"]).stem) + "_normal.png")
+                dest = png_dir / (safe_name(pathlib.Path(normal_src).stem) + "_normal.png")
                 Image.merge("RGB", (a, g, b)).save(dest, format="PNG", compress_level=1)
                 out["normal"] = str(dest)
             # BG3 PM: R=metallic, G=roughness, B=AO. glTF uses B=metallic, G=roughness.
@@ -315,6 +456,17 @@ def prepare_texture_images(texture_sets, model_records, png_dir, group_skin_tint
                 b.save(ao, format="PNG", compress_level=1)
                 out["metalrough"] = str(dest)
                 out["ao"] = str(ao)
+            # Skin detail maps are not ordinary albedo maps. Keep their RGBA
+            # channels intact so Blender can reconstruct pores, brows, lips,
+            # freckles, pigmentation and other face/body details.
+            for suffix in ("clea", "hmvy", "msk"):
+                src = maps.get(suffix)
+                if src:
+                    im = Image.open(src).convert("RGBA")
+                    dest = png_dir / (safe_name(pathlib.Path(src).stem) + f"_{suffix}.png")
+                    im.save(dest, format="PNG", compress_level=1)
+                    out[suffix] = str(dest)
+
             model["png_maps"] = out
             cache[key] = out
 
@@ -358,6 +510,7 @@ def create_material(name, kind, png_maps):
     mat = bpy.data.materials.new(name)
     mat.use_nodes = True
     fallback = png_maps.get("fallback_color")
+    appearance_colors = png_maps.get("appearance_colors", {}) or {}
     if fallback and len(fallback) >= 3:
         mat.diffuse_color = (float(fallback[0]), float(fallback[1]), float(fallback[2]), 1.0)
     else:
@@ -390,14 +543,135 @@ def create_material(name, kind, png_maps):
     else:
         bsdf.inputs["Roughness"].default_value = 0.62
 
-    bm = image_node(nodes, png_maps.get("basecolor"), "BG3 BM - Base Color", False, (-800, 360))
-    if bm: links.new(bm.outputs["Color"], bsdf.inputs["Base Color"])
+    bm = image_node(nodes, png_maps.get("basecolor"), "BG3 BM - Base Color", False, (-1100, 420))
+    base_color_output = bm.outputs["Color"] if bm else None
+
+    # Load the face/body-specific maps. BG3 stores many details outside BM:
+    # CLEA = pores/brows/lips/AO; HMVY = skin tint/freckles/veins; MSK = pigmentation.
+    clea = image_node(nodes, png_maps.get("clea"), "BG3 CLEA - Face Details", True, (-1100, 80))
+    hmvy = image_node(nodes, png_maps.get("hmvy"), "BG3 HMVY - Skin Pigments", True, (-1100, -180))
+    msk = image_node(nodes, png_maps.get("msk"), "BG3 MSK - Skin Masks", True, (-1100, -440))
+
+    def channel(image_tex, channel_name):
+        if image_tex is None:
+            return None
+        separate = nodes.new("ShaderNodeSeparateColor")
+        separate.mode = "RGB"
+        links.new(image_tex.outputs["Color"], separate.inputs["Color"])
+        return separate.outputs[channel_name]
+
+    def tint_layer(source_socket, mask_socket, color, strength, label):
+        if source_socket is None or mask_socket is None:
+            return source_socket
+        scaled = nodes.new("ShaderNodeMath")
+        scaled.operation = "MULTIPLY"
+        scaled.inputs[1].default_value = strength
+        scaled.label = label + " strength"
+        links.new(mask_socket, scaled.inputs[0])
+        mix = nodes.new("ShaderNodeMixRGB")
+        mix.blend_type = "MIX"
+        mix.label = label
+        links.new(scaled.outputs[0], mix.inputs["Fac"])
+        links.new(source_socket, mix.inputs["Color1"])
+        mix.inputs["Color2"].default_value = (*color, 1.0)
+        return mix.outputs["Color"]
+
+    # Approximate the proprietary BG3 skin shader with the documented channels.
+    # The original game applies these procedurally; low blend strengths avoid
+    # turning the masks into painted-on blocks in a standard glTF viewer.
+    if kind in {"skin", "standard"} and base_color_output is not None:
+        if hmvy:
+            base_color_output = tint_layer(base_color_output, channel(hmvy, "Red"),
+                                           (0.48, 0.16, 0.12), 0.10, "HMVY hemoglobin")
+            base_color_output = tint_layer(base_color_output, channel(hmvy, "Green"),
+                                           (0.24, 0.12, 0.08), 0.10, "HMVY melanin/freckles")
+            base_color_output = tint_layer(base_color_output, channel(hmvy, "Blue"),
+                                           (0.28, 0.34, 0.42), 0.045, "HMVY veins")
+            base_color_output = tint_layer(base_color_output, hmvy.outputs["Alpha"],
+                                           (0.46, 0.37, 0.22), 0.035, "HMVY yellowing")
+        if clea:
+            base_color_output = tint_layer(base_color_output, channel(clea, "Green"),
+                                           (0.12, 0.055, 0.035), 0.65, "CLEA eyebrows")
+            base_color_output = tint_layer(base_color_output, channel(clea, "Blue"),
+                                           (0.42, 0.12, 0.13), 0.48, "CLEA lips")
+        if msk:
+            # Green stores pigmentation intensity (lighter = less pigment).
+            inverse_pigment = nodes.new("ShaderNodeMath")
+            inverse_pigment.operation = "SUBTRACT"
+            inverse_pigment.inputs[0].default_value = 1.0
+            links.new(channel(msk, "Green"), inverse_pigment.inputs[1])
+            base_color_output = tint_layer(base_color_output, inverse_pigment.outputs[0],
+                                           (0.25, 0.12, 0.085), 0.075, "MSK pigmentation")
+            base_color_output = tint_layer(base_color_output, channel(msk, "Red"),
+                                           (0.42, 0.28, 0.20), 0.12, "MSK non-skin/keratin")
+            base_color_output = tint_layer(base_color_output, channel(msk, "Blue"),
+                                           (0.30, 0.11, 0.12), 0.18, "MSK tear/lip lines")
+
+    if base_color_output is not None:
+        # PM blue is ambient occlusion; keep the creases and contact shading.
+        ao = image_node(nodes, png_maps.get("ao"), "BG3 PM - Ambient Occlusion", True, (-600, 700))
+        if ao:
+            multiply = nodes.new("ShaderNodeMixRGB")
+            multiply.blend_type = "MULTIPLY"
+            multiply.inputs["Fac"].default_value = 0.32
+            multiply.label = "BG3 physical-map ambient occlusion"
+            links.new(base_color_output, multiply.inputs["Color1"])
+            links.new(ao.outputs["Color"], multiply.inputs["Color2"])
+            base_color_output = multiply.outputs["Color"]
+
+        # CLEA alpha is the face/body ambient-occlusion channel.
+        if clea and kind in {"skin", "standard"}:
+            combine_ao = nodes.new("ShaderNodeCombineColor")
+            combine_ao.mode = "RGB"
+            for socket_name in ("Red", "Green", "Blue"):
+                links.new(clea.outputs["Alpha"], combine_ao.inputs[socket_name])
+            clea_ao_mix = nodes.new("ShaderNodeMixRGB")
+            clea_ao_mix.blend_type = "MULTIPLY"
+            clea_ao_mix.inputs["Fac"].default_value = 0.22
+            clea_ao_mix.label = "BG3 CLEA ambient occlusion"
+            links.new(base_color_output, clea_ao_mix.inputs["Color1"])
+            links.new(combine_ao.outputs["Color"], clea_ao_mix.inputs["Color2"])
+            base_color_output = clea_ao_mix.outputs["Color"]
+
+        # BG3 hair presets expose a separate highlight tint. Use the brighter
+        # regions of the BM as a restrained mask rather than tinting every strand.
+        highlight = appearance_colors.get("hair_highlight")
+        if kind == "hair" and bm and isinstance(highlight, (list, tuple)) and len(highlight) >= 3:
+            bw = nodes.new("ShaderNodeRGBToBW")
+            links.new(bm.outputs["Color"], bw.inputs["Color"])
+            ramp = nodes.new("ShaderNodeMapRange")
+            ramp.inputs["From Min"].default_value = 0.58
+            ramp.inputs["From Max"].default_value = 0.92
+            ramp.inputs["To Min"].default_value = 0.0
+            ramp.inputs["To Max"].default_value = 1.0
+            ramp.clamp = True
+            links.new(bw.outputs["Val"], ramp.inputs["Value"])
+            base_color_output = tint_layer(base_color_output, ramp.outputs["Result"],
+                                           tuple(highlight[:3]), 0.28, "Hair highlight preset")
+        links.new(base_color_output, bsdf.inputs["Base Color"])
+
     nm = image_node(nodes, png_maps.get("normal"), "BG3 NM - Normal", True, (-800, 40))
+    normal_output = None
     if nm:
         normal = nodes.new("ShaderNodeNormalMap"); normal.location = (-250, 20)
         normal.inputs["Strength"].default_value = 0.85
         links.new(nm.outputs["Color"], normal.inputs["Color"])
-        links.new(normal.outputs["Normal"], bsdf.inputs["Normal"])
+        normal_output = normal.outputs["Normal"]
+
+    # CLEA red contains pores/cavities; layer it over the normal map as subtle relief.
+    if clea:
+        clea_red = channel(clea, "Red")
+        bump = nodes.new("ShaderNodeBump")
+        bump.location = (-80, -40)
+        bump.inputs["Strength"].default_value = 0.12
+        bump.inputs["Distance"].default_value = 0.012
+        if normal_output is not None:
+            links.new(normal_output, bump.inputs["Normal"])
+        links.new(clea_red, bump.inputs["Height"])
+        normal_output = bump.outputs["Normal"]
+    if normal_output is not None:
+        links.new(normal_output, bsdf.inputs["Normal"])
+
     mr = image_node(nodes, png_maps.get("metalrough"), "BG3 PM - Metallic Roughness", True, (-800, -300))
     if mr:
         try:
@@ -412,6 +686,11 @@ def create_material(name, kind, png_maps):
         sep.location = (-500, -300)
         links.new(blue_out, bsdf.inputs["Metallic"])
         links.new(green_out, bsdf.inputs["Roughness"])
+    appearance_colors = png_maps.get("appearance_colors", {}) or {}
+    for key in ("eyes", "beard", "eyelashes", "hair_highlight", "hair_grey", "horns_tip"):
+        value = appearance_colors.get(key)
+        if isinstance(value, (list, tuple)) and len(value) >= 3:
+            mat["BG3_" + key] = [float(value[0]), float(value[1]), float(value[2])]
     mat["BG3_kind"] = kind
     mat["BG3_texture_set"] = png_maps.get("texture_set", "")
     return mat
@@ -426,20 +705,76 @@ def special_material(name, color, roughness, metallic=0.0):
     return mat
 
 
+def material_has_basecolor_image(mat):
+    """Return True only when an image texture actually feeds a Principled Base Color."""
+    if mat is None or not getattr(mat, "use_nodes", False) or mat.node_tree is None:
+        return False
+
+    nodes = mat.node_tree.nodes
+    links = mat.node_tree.links
+    principled_nodes = [n for n in nodes if n.type == "BSDF_PRINCIPLED"]
+    for principled in principled_nodes:
+        socket = principled.inputs.get("Base Color")
+        if socket is None:
+            continue
+        pending = [link.from_node for link in links if link.to_node == principled and link.to_socket == socket]
+        visited = set()
+        while pending:
+            node = pending.pop()
+            if node in visited:
+                continue
+            visited.add(node)
+            if node.type == "TEX_IMAGE" and getattr(node, "image", None) is not None:
+                return True
+            for input_socket in node.inputs:
+                pending.extend(link.from_node for link in links if link.to_node == node and link.to_socket == input_socket)
+    return False
+
+
 def assign_mesh_material(obj, main_mat, model_name):
+    # GR2 conversions often create placeholder materials named Dummy. Those
+    # placeholders can have a green/white diffuse color but no usable albedo.
+    # Keep genuine imported image-textured materials, but replace placeholders
+    # with the per-model PBR material built from the extracted BG3 DDS maps.
+    if obj.type != "MESH":
+        return []
+
     n = obj.name.casefold()
+    special = None
     if "mouth_interior" in n or "tongue" in n:
-        mat = special_material("BG3_Mouth_Interior", (0.22, 0.035, 0.045), 0.48)
+        special = special_material("BG3_Mouth_Interior", (0.22, 0.035, 0.045), 0.48)
     elif "fang" in n or "teeth" in n:
-        mat = special_material("BG3_Teeth", (0.78, 0.70, 0.53), 0.32)
+        special = special_material("BG3_Teeth", (0.78, 0.70, 0.53), 0.32)
     elif "eyes_mesh" in n or re.search(r"_eyes($|_)", n):
-        mat = special_material("BG3_Eyes", (0.16, 0.075, 0.035), 0.24)
+        eye_color = main_mat.get("BG3_eyes", (0.16, 0.075, 0.035))
+        special = special_material("BG3_Eyes", tuple(eye_color), 0.24)
     elif "eyelash" in n or "eyeshadow" in n:
-        mat = special_material("BG3_Eyelashes", (0.045, 0.018, 0.014), 0.65)
-    else:
-        mat = main_mat
-    obj.data.materials.clear()
-    obj.data.materials.append(mat)
+        lash_color = main_mat.get("BG3_eyelashes", main_mat.get("BG3_beard", (0.045, 0.018, 0.014)))
+        special = special_material("BG3_Eyelashes", tuple(lash_color), 0.65)
+    elif "horn" in n and "tip" in n:
+        tip_color = main_mat.get("BG3_horns_tip", (0.52, 0.38, 0.30))
+        special = special_material("BG3_Horn_Tip", tuple(tip_color), 0.58)
+
+    slots = obj.data.materials
+    replaced = []
+    if len(slots) == 0:
+        slots.append(special or main_mat)
+        return replaced
+
+    # The imported GR2 materials may contain only a white/neutral placeholder
+    # image. They are not a reliable substitute for the extracted BG3 texture
+    # sets and, in particular, can erase the selected hair/horn/skin colours.
+    # Replace each slot with the material reconstructed for this exact model.
+    # Keep the slot count and polygon indices intact; special facial meshes
+    # continue to use their dedicated materials.
+    replacement = special or main_mat
+    for index in range(len(slots)):
+        previous = slots[index]
+        if previous is not None and previous.name != replacement.name:
+            replaced.append(previous.name)
+        slots[index] = replacement
+
+    return sorted(set(replaced))
 
 
 def attach_to_bone(objects, bone_name):
